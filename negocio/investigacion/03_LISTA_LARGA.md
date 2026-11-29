@@ -23,3 +23,11 @@ Filtros F1–F8 definidos en `00_CRITERIOS.md`. ✅ pasa · ❌ no pasa · ⚠�
 3. TAM/SAM/SOM honesto para las que sobrevivan (datos de matrícula en ESO/Bachillerato del Ministerio de Educación; nº de docentes; nº de micro-negocios).
 4. Revisar EULA de Minecraft para L10 (descartar o mantener).
 5. Verificar edad mínima en términos oficiales de Etsy, Payhip, Lemon Squeezy, Gumroad.
+
+## Actualización Día 2 (2026-11-29) — ver `04_DEMANDA_Y_COMPETENCIA.md`
+- **L10 → DESCARTADA** (EULA/Usage Guidelines de Minecraft: vender mods fuera del Marketplace aprobado no está permitido; riesgo de plataforma).
+- **L11 → DESCARTADA como principal** (Wuolah/StuDocu/StudySmarter/Anki gratis; el dueño no domina aún el temario de Bachillerato).
+- **L2, L5 → débiles** (saturación, poca ventaja del dueño).
+- **L1 + L7 + L8 → fusionadas** en "Kit de estudio ES" (producto + herramienta gratis como imán de tráfico + guía bonus).
+- **L3 → viva**, demanda probada (prensa + eduki), con problema de credibilidad que hay que mitigar.
+- Pendiente: generar 1–2 ideas nuevas donde el perfil del dueño sea ventaja.

@@ -18,7 +18,10 @@ Investigado el 2026-10-19. **[V]** = confirmado en fuente oficial; **[S]** = fue
 ## Restricciones de edad (el dueño tiene 14 años)
 - **Stripe** [V]: mínimo 13 años para cuenta Standard; si <18, un tutor legal debe figurar como titular antes de cobrar o transferir fondos. Express/Custom: 18+. ([support.stripe.com](https://support.stripe.com/questions/can-i-use-stripe-if-i-am-under-18))
 - **Fiverr** [V]: 13–17 solo mediante cuenta del padre/madre/tutor.
-- **Etsy, Gumroad, Payhip, Lemon Squeezy**: edad mínima no verificada hoy → asumir 18+ y **cuenta a nombre del adulto**. 🔴 Pendiente de verificar en sus términos oficiales.
+- **Etsy** [V vía buscador, help center oficial]: la persona titular de la cuenta debe tener 18+. Entre 13 y 17 años se permite participar solo con permiso y supervisión directa del padre/madre/tutor, que es el **titular de la cuenta**, con sus datos y finanzas; la sección "About" debe nombrar a todos los miembros. ([Etsy Help](https://help.etsy.com/hc/en-gb/articles/360040983333-Can-Minors-Sell-on-Etsy), [House Rules](https://www.etsy.com/help/article/127)) *(Verificado el día 2)*
+- **Gumroad** [V parcial]: los términos exigen "edad legal para firmar un contrato vinculante"; según un resumen de terceros, un menor de 18 necesita permiso del tutor [S]. → Cuenta del adulto. ([Gumroad terms](https://gumroad.com/terms))
+- **Payhip** [V]: los términos no fijan edad mínima; solo exigen tener cuenta activa de PayPal o Stripe y definen la relación como "business to business". Como Stripe y PayPal exigen 18+ (o tutor titular), en la práctica → **cuenta del adulto**. ([payhip.com/terms](https://payhip.com/terms))
+- **Lemon Squeezy** [V]: sin edad mínima explícita; el cliente declara tener "the necessary right, power and authority" para firmar el acuerdo → un menor no la tiene → **cuenta del adulto**. ([lemonsqueezy.com/terms](https://www.lemonsqueezy.com/terms))
 
 → Implicación de diseño: TODO el cobro va a nombre del adulto responsable. El dueño crea el producto y la web; el adulto es el titular comercial.
 

@@ -1,12 +1,13 @@
 {
   "fase": 1,
-  "dia_global": 2,
+  "dia_global": 3,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": null,
-  "ultima_sesion": "2026-10-19",
-  "hecho_ultima_sesion": "Día 1: estructura creada; criterios de filtro fijados; investigación de plataformas/comisiones/edad; panorama de 6 modelos; lista larga de 12 ideas con primer filtro (7 pasan, 4 descartadas, 1 dudosa).",
-  "siguiente_tarea": "Validar demanda y competencia en español para L1, L3, L5 (luego L2, L7, L11); revisar EULA Minecraft (L10); verificar edad mínima en términos de Etsy/Payhip/Lemon Squeezy/Gumroad.",
-  "ideas_vivas": ["L1", "L2", "L3", "L5", "L7", "L8", "L11", "L10?"]
+  "ultima_sesion": "2026-11-29",
+  "hecho_ultima_sesion": "Día 2: demanda y competencia en español de L1, L2, L3, L5, L7, L11 (04_DEMANDA_Y_COMPETENCIA.md); matrícula 2024-25 del Ministerio (ESO 2,09 M, Bach 0,70 M, Primaria 2,71 M, docentes 0,79 M); edad mínima verificada en Etsy, Payhip, Lemon Squeezy y Gumroad (en todas, la cuenta va a nombre del adulto); L10 y L11 descartadas; L1+L7+L8 fusionadas.",
+  "siguiente_tarea": "Generar 1-2 ideas nuevas donde el perfil del dueño (14 años, español) sea ventaja; buscar datos cuantitativos de demanda (Google Trends / autocompletado / nº reseñas); puntuar formalmente P1-P6 las candidatas y hacer un primer TAM/SAM/SOM de 'Kit de estudio ES'.",
+  "ideas_vivas": ["L1+L7+L8 (Kit de estudio ES)", "L3", "L5 (micronicho)", "L2 (débil)"],
+  "ideas_descartadas": ["L4", "L6", "L9", "L10", "L11", "L12"]
 }
