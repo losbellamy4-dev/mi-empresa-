@@ -461,3 +461,31 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 3. Para publicar: cuenta de Canva, enlaces en la guía, fotos de stock con licencia y cuenta de Etsy del adulto (ver la lista del paquete).
 
 **Primera tarea de la próxima sesión**: `git fetch` y ponerse sobre la rama más avanzada. Después, especificación del pack del segundo sector (psicólogos).
+
+---
+
+## Día 21 — 2026-11-29 (Fase 2, preparando Fase 3: especificación del 2.º sector)
+
+**Continuidad**
+- La sesión volvió a arrancar en el **Día 1** (13.ª vez, rama `uuuhxr`). Esta vez **no** lo detecté al inicio: rehíce el Día 2 (demanda, edades, descarte de L10) y lo vi después del primer push, al listar las ramas del remoto. Se perdió aproximadamente media sesión.
+- Arreglo: `merge -s ours` de mi Día 2 sobre `npcn86` (Día 20). El árbol es el del Día 20 y el duplicado queda en el historial, anulado. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+- **Lección para la tarea:** hacer el `git fetch` de todas las ramas **antes** de leer `ESTADO.json`, no después.
+
+**Avances**
+- `investigacion/17_ESPEC_PACK_PSICOLOGOS.md`: especificación del pack del 2.º sector.
+  - Reglas del **Código Deontológico del Psicólogo** (COP Madrid, versión de 2022), leídas en el texto oficial: art. 45 (casos sin identificar), 50 (comunicaciones comerciales según la ley), 51 (titulación, nada de títulos ambiguos ni técnicas dudosas), 32 (no crear falsas expectativas) y 54 (honorarios claros).
+  - Consecuencias en el diseño: **sin testimonios** (se sustituyen por "mito vs. realidad" y FAQ), sin verbos de resultado, hueco fijo de **nº de colegiado** y hueco opcional de **línea de crisis** (024/112).
+  - 10 plantillas y **34 diseños por idioma** (suma comprobada), 3 paletas propias y calendario de 30 días del sector (por hacer).
+  - Competencia en Etsy-EN: packs de **100–200 diseños a 18–26 $**. Nuestro pack de 34 diseños a 22 $ sale caro por diseño, así que allí el diferenciador tiene que ser ES+EN, el calendario y textos que respetan la deontología, no la cantidad.
+- Comprobado en el simulador: el catálogo `BB+2EN` ya da a psicólogos un **factor de demanda de 0,5** en Etsy-EN (`dia10.py:90`).
+
+**Aprendizaje**
+- El 2.º sector es más delicado que inmobiliarias (riesgo deontológico) y está más saturado en inglés. Sigue siendo buena opción para la parte **en español** (poca competencia), pero en Etsy-EN el modelo podría ser optimista.
+- El simulador no se ha corrido hoy: no ha cambiado ningún parámetro. El veredicto sigue en **NO** con supuestos conservadores (referencia: 42,0 %).
+
+**Bloqueos (🔴)**:
+1. Cambiar la rama por defecto a `claude/confident-tesla-uuuhxr`, o fusionar su PR.
+2. Elegir la idea (pendiente desde el Día 4).
+3. Cuando toque: revisión ética de los textos del pack de psicólogos.
+
+**Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, `simulador/dia21.py`: estrés con factor 0,3 para psicólogos en Etsy-EN.

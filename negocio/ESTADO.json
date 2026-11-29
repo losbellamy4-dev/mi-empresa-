@@ -1,13 +1,13 @@
 {
   "fase": 2,
-  "dia_global": 21,
+  "dia_global": 22,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": "Elegir idea A/B/C. Recomendación Día 8: B como catálogo (inmobiliarias + psicólogos, 17/29 €) vendido en web ES (Payhip) + Etsy con anuncios en español E INGLÉS. Ver 🔴_ACCION_REQUERIDA.md. Responder en negocio/RESPUESTA_HUMANO.md.",
-  "ultima_sesion": "2026-11-28",
-  "hecho_ultima_sesion": "Día 20: arrancó en el Día 1 (12.ª vez), fast-forward a ivpvmb. Simulador sin Pack Agencia (dia20.py): BB+2EN 43,0 % → 42,0 %. Paquete de lanzamiento del anuncio ancla de Etsy (entregables/paquete_etsy_anuncio1/: textos planos EN/ES, LEEME con checklist 🔴, manifiesto, zip opcional). Corregido 'guía de 1 página' → 2 páginas en los anuncios.",
-  "siguiente_tarea": "1) git fetch y ponerse sobre la rama más avanzada; revisar RESPUESTA_HUMANO. 2) Segundo sector (psicólogos): especificación del pack (investigacion/), sin maquetas aún. 3) Si sobra tiempo: anuncios sueltos 2–5 en el paquete de Etsy.",
+  "ultima_sesion": "2026-11-29",
+  "hecho_ultima_sesion": "Día 21: arrancó en el Día 1 (13.ª vez, rama uuuhxr) y rehízo el Día 2 antes de detectarlo; se integró con merge -s ours sobre npcn86 (se conserva el árbol del Día 20). Especificación del pack de psicólogos (investigacion/17_ESPEC_PACK_PSICOLOGOS.md): reglas del Código Deontológico (arts. 32, 45, 50, 51 y 54), 10 plantillas y 34 diseños por idioma, sin testimonios, con huecos de nº de colegiado y línea de crisis; precios de la competencia en Etsy-EN (packs de 100–200 diseños a 18–26 $).",
+  "siguiente_tarea": "1) ANTES DE NADA: git fetch de todas las ramas y ponerse sobre la más avanzada (la de mayor dia_global); revisar RESPUESTA_HUMANO. 2) Simulador: estrés con factor 0,3 para psicólogos en Etsy-EN (dia21.py) frente al 42,0 %. 3) Calendario de 30 días del sector psicólogos (adaptar calendario.py).",
   "finalistas": {
     "A": "L13+L7 opositores",
     "B": "L5 inmobiliarias",
@@ -19,7 +19,7 @@
     "B": 0.35,
     "C": 0.23
   },
-  "nota_ramas": "Línea principal: 5cc7e21 → lauy9y (D2) → ise0l1 (D3) → fnmjjw (D4) → bb8zsu (D5) → wrrkun (D6) → e2k4ce (D7) → 2loft6 (D8). Todas las demás ramas confident-tesla-* son Días 2 duplicados (descartados). Rama por defecto (2gx72p) sigue en el Día 1. → 9sf6u8 (D9). Duplicados D2 adicionales: uph903, 1zg9sz, lfcc0k (13–15 nov). → 2hgi05 (D10). → tkfnj4 (D11; su commit de Día 2 duplicado queda en el historial pero anulado: el árbol es el de 2hgi05 + Día 11). → ucgjlr (D12, integra tkfnj4 por fast-forward/merge). → sff658 (D13). → b5hizx (D14, fast-forward desde sff658). → rzx5pl (D15: merge de b5hizx; el árbol es igual al de b5hizx más el registro del Día 15). → bc2ql2 (D16: merge de rzx5pl que conserva su árbol + registro; su Día 2 duplicado queda anulado). → dcbtqp (D17: merge de bc2ql2 que conserva su árbol; su Día 2 duplicado queda anulado). → lilbm4 (D18: fast-forward desde dcbtqp, sin duplicado). → ivpvmb (D19: fast-forward desde lilbm4, sin duplicado). → npcn86 (D20: fast-forward desde ivpvmb, sin duplicado).",
+  "nota_ramas": "Línea principal: 5cc7e21 → lauy9y (D2) → ise0l1 (D3) → fnmjjw (D4) → bb8zsu (D5) → wrrkun (D6) → e2k4ce (D7) → 2loft6 (D8). Todas las demás ramas confident-tesla-* son Días 2 duplicados (descartados). Rama por defecto (2gx72p) sigue en el Día 1. → 9sf6u8 (D9). Duplicados D2 adicionales: uph903, 1zg9sz, lfcc0k (13–15 nov). → 2hgi05 (D10). → tkfnj4 (D11; su commit de Día 2 duplicado queda en el historial pero anulado: el árbol es el de 2hgi05 + Día 11). → ucgjlr (D12, integra tkfnj4 por fast-forward/merge). → sff658 (D13). → b5hizx (D14, fast-forward desde sff658). → rzx5pl (D15: merge de b5hizx; el árbol es igual al de b5hizx más el registro del Día 15). → bc2ql2 (D16: merge de rzx5pl que conserva su árbol + registro; su Día 2 duplicado queda anulado). → dcbtqp (D17: merge de bc2ql2 que conserva su árbol; su Día 2 duplicado queda anulado). → lilbm4 (D18: fast-forward desde dcbtqp, sin duplicado). → ivpvmb (D19: fast-forward desde lilbm4, sin duplicado). → npcn86 (D20: fast-forward desde ivpvmb, sin duplicado). → uuuhxr (D21: merge -s ours de npcn86; su Día 2 duplicado queda anulado).",
   "prob_500_fase2_v1": {
     "A": 0.222,
     "B": 0.386,
@@ -37,8 +37,8 @@
     "precio único más alto",
     "escalera de 4 € en Etsy"
   ],
-  "segundo_sector_B": "psicólogos (reserva: fisioterapia)",
-  "rama_mas_avanzada": "claude/confident-tesla-npcn86",
+  "segundo_sector_B": "psicólogos (reserva: fisioterapia) — especificación en investigacion/17_ESPEC_PACK_PSICOLOGOS.md",
+  "rama_mas_avanzada": "claude/confident-tesla-uuuhxr",
   "prob_500_fase2_v4": {
     "BB_etsyES": 0.416,
     "BB_hotmart": 0.318,
