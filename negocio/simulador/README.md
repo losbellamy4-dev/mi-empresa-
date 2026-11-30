@@ -13,3 +13,5 @@ Solo usa la librería estándar de Python.
   `python3 dia8.py [n_corridas] [semilla]` → `resultados/dia8.md`, `.json` y `tornado_dia8.svg` (≈ 11 s).
 - `dia9.py` (Día 9): umbral de corte para la prueba de Etsy-EN → `resultados/dia9.md`.
 - `dia10.py` (Día 10): auditoría de P(0 ventas) con "canales muertos" (modelo v5) y regla de la prueba Etsy-EN recalculada → `resultados/dia10.md`.
+- `dia12.py`–`dia14.py`, `dia20.py`: sensibilidad de canales muertos, oferta grande, sueltos (caníbal/aditivo) y oferta real de un solo nivel (referencia actual 42,0 %) → `resultados/dia12–14.md`, `dia20.md`.
+- `dia21.py` (Día 22): estrés del 2.º sector (psicólogos en Etsy-EN ×0,3 / ×0) y aporte del 2.º sector → `resultados/dia21.md`.

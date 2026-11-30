@@ -1,0 +1,54 @@
+{
+ "n": 8000,
+ "semilla": 42,
+ "ref_0.5": {
+  "desc": "Referencia Día 20 (`un_nivel_ancla`): psicólogos Etsy-EN ×0,5",
+  "mediana": 362.109320661157,
+  "p10": -20.479041322314053,
+  "p90": 2365.262589586777,
+  "prob_500": 0.420125,
+  "prob_0_ventas": 0.07125,
+  "ventas_mediana": 32.0,
+  "media": 998.2273364188002
+ },
+ "psi_en_0.3": {
+  "desc": "Estrés: psicólogos Etsy-EN ×0,3",
+  "mediana": 328.32919090909087,
+  "p10": -22.373988429752067,
+  "p90": 2115.62925768595,
+  "prob_500": 0.394875,
+  "prob_0_ventas": 0.076,
+  "ventas_mediana": 30.0,
+  "media": 885.7746989846898
+ },
+ "psi_en_0.0": {
+  "desc": "Extremo: el pack de psicólogos no vende en Etsy-EN",
+  "mediana": 279.78569338842976,
+  "p10": -7.373988429752069,
+  "p90": 1729.22416231405,
+  "prob_500": 0.354125,
+  "prob_0_ventas": 0.07125,
+  "ventas_mediana": 25.0,
+  "media": 740.1863804154938
+ },
+ "psi_en_0.3_es_0.3": {
+  "desc": "Estrés doble: psicólogos ×0,3 en Etsy-EN y en Etsy-ES/web",
+  "mediana": 313.5013780991736,
+  "p10": -20.479041322314053,
+  "p90": 2010.0743867768592,
+  "prob_500": 0.3865,
+  "prob_0_ventas": 0.0725,
+  "ventas_mediana": 28.0,
+  "media": 869.7814686179738
+ },
+ "solo_inmob": {
+  "desc": "Sin 2.º sector: solo inmobiliarias (Etsy-ES/web + Etsy-EN)",
+  "mediana": 247.13941363636363,
+  "p10": -2.7395206611570266,
+  "p90": 1583.2758461157023,
+  "prob_500": 0.321875,
+  "prob_0_ventas": 0.0905,
+  "ventas_mediana": 21.0,
+  "media": 663.9597352799585
+ }
+}

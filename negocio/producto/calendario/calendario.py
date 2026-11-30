@@ -141,7 +141,7 @@ def html_cal(lang, mezcla):
         filas.append(
             f'<div class="d"><div class="n">{t["dia"]} {dia}</div>'
             f'<div class="tag" style="background:{PALETA[obj]}">{OBJ[obj][i]}</div>'
-            f'<div class="p">#{p} {html.escape(PLANTILLAS[p][i])} · {fmt}</div>'
+            f'<div class="p">#{p} {html.escape(PLANTILLAS[p][i])} · {fmt if lang == "es" else fmt.replace("carrusel", "carousel")}</div>'
             f'<div class="i">{html.escape(idea)}</div></div>')
     leyenda = " · ".join(f'<span style="color:{PALETA[k]}">■</span> {OBJ[k][i]}: {v}' for k, v in mezcla.items())
     return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8">

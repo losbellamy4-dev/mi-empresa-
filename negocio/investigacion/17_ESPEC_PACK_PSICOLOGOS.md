@@ -68,7 +68,7 @@ El **Código Deontológico del Psicólogo** (versión del COP Madrid, con las mo
 | 9 | Modalidades / Services overview | post | 1 | "Terapia individual · Pareja · Online · Idiomas: [ ]" | Solo servicios para los que tenga titulación |
 | 10 | Portadas de destacadas / Highlight covers | portada | 12 iconos | "Sobre mí · Consulta · FAQ · Recursos · Contacto…" | — |
 
-**Total:** 4+1+3+2+4+3+2+2+1+12 = **34 diseños por idioma** (comprobado), más el **calendario de 30 días del sector** (#11, por hacer: adaptar `producto/calendario/calendario.py` con una mezcla propia. Propuesta [E]: valor/psicoeducación 10, confianza 8, cercanía 6, llamada a la acción 3, fechas 3. Ningún tipo dos días seguidos).
+**Total:** 4+1+3+2+4+3+2+2+1+12 = **34 diseños por idioma** (comprobado), más el **calendario de 30 días del sector** (#11, **hecho el Día 22**: `producto/calendario_psicologos/`, PDF ES/EN. Mezcla psicoeducación 10, confianza 8, cercanía 6, llamada a la acción 3, fechas 3; ni plantilla ni objetivo dos días seguidos; el script rechaza palabras de promesa, testimonio o urgencia).
 
 ## 5. Entregables por plantilla (igual que inmobiliarias)
 - PDF de descarga con los enlaces "Usar como plantilla" de Canva (ES/EN) y la guía de 2 páginas adaptada al sector (+ un recuadro de "Buenas prácticas éticas al publicar").
@@ -76,7 +76,7 @@ El **Código Deontológico del Psicólogo** (versión del COP Madrid, con las mo
 - Texto del anuncio en ES y EN (título ≤ 140 caracteres, 13 etiquetas ≤ 20).
 
 ## 6. Riesgos e incógnitas para el simulador
-1. **Precio por diseño en Etsy-EN** frente a packs de 100–200 diseños (ver §2). Comprobado: el catálogo `BB+2EN` (`simulador/dia10.py:90`) ya modela psicólogos con **factor de demanda 0,5** frente a inmobiliarias (la pieza `(0.5, "etsy_en", True)`), así que ya hay un descuento. Falta saber si basta, dado que aquí la competencia ofrece 3–6 veces más diseños por un precio parecido. → Próxima sesión: escenario de estrés con factor 0,3 para psicólogos en Etsy-EN y anotar cuánto cae P(≥ 500 €) desde el 42,0 %.
+1. **Precio por diseño en Etsy-EN** frente a packs de 100–200 diseños (ver §2). Comprobado: el catálogo `BB+2EN` (`simulador/dia10.py:90`) ya modela psicólogos con **factor de demanda 0,5** frente a inmobiliarias (la pieza `(0.5, "etsy_en", True)`), así que ya hay un descuento. Falta saber si basta, dado que aquí la competencia ofrece 3–6 veces más diseños por un precio parecido. → **Hecho el Día 22** (`simulador/dia21.py` → `resultados/dia21.md`): con factor 0,3, P(≥ 500 €) baja de 42,0 % a **39,5 %** (−2,5 pp); si el pack no vende nada en inglés, a 35,4 % (−6,6 pp). Sin 2.º sector (solo inmobiliarias): 32,2 %. Conclusión [E]: el 2.º sector suma ≈ +10 pp, pero la mayor parte se mantiene aunque Etsy-EN rinda poco para psicólogos; su valor está sobre todo en el mercado en español.
 2. **Riesgo de reputación (F8):** que un texto de ejemplo choque con la deontología. Se mitiga con la revisión 🔴 y con textos neutros.
 3. **Ventaja del dueño:** baja en este sector (un adolescente no es psicólogo). Se compensa porque el producto es **diseño**, no contenido clínico.
 

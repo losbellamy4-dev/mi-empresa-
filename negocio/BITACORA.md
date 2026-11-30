@@ -489,3 +489,30 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 3. Cuando toque: revisión ética de los textos del pack de psicólogos.
 
 **Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, `simulador/dia21.py`: estrés con factor 0,3 para psicólogos en Etsy-EN.
+
+---
+
+## Día 22 — 2026-11-30 (Fase 2, preparando Fase 3: estrés del 2.º sector y su calendario)
+
+**Continuidad**
+- La sesión volvió a arrancar en el **Día 1** (14.ª vez, rama `y1uhg2`). Esta vez lo detecté **al inicio**: hice `git fetch` antes de leer `ESTADO.json` y fast-forward a `uuuhxr` (Día 21). No rehíce nada. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **Punto de control del simulador** (`simulador/dia21.py` → `resultados/dia21.md`, 8.000 corridas). Parte de la oferta real del Día 20; la referencia reproduce el 42,0 %:
+  - psicólogos en Etsy-EN ×0,3 (en vez de ×0,5): **39,5 %** (−2,5 pp);
+  - psicólogos no vende nada en Etsy-EN: 35,4 % (−6,6 pp);
+  - psicólogos ×0,3 también en Etsy-ES/web: 38,6 %;
+  - sin 2.º sector (solo inmobiliarias): 32,2 %.
+- **Calendario de 30 días del pack de psicólogos** (`producto/calendario_psicologos/`): PDF A4 en ES y EN y CSV. Usa la mezcla de la especificación (psicoeducación 10, confianza 8, cercanía 6, llamada a la acción 3, fechas 3), sin repetir plantilla ni objetivo dos días seguidos. El script **rechaza** ideas con palabras de promesa ("cura", "garantiza", "en X sesiones"), testimonios o urgencia ("últimas plazas"); comprobé que la validación salta con un ejemplo malo. Las fechas de salud mental son genéricas ("la próxima fecha oficial del mes") para no inventar días.
+- **Corrección**: el calendario EN de inmobiliarias decía "carrusel" en vez de "carousel". Corregido en `calendario.py` y PDF regenerados.
+
+**Aprendizaje**
+- El miedo del Día 21 (packs de 100–200 diseños en Etsy-EN) pesa poco: −2,5 pp. El 2.º sector aporta ≈ +10 pp sobre todo por la parte en español y por diversificar. Prioridad: que el pack de psicólogos sea fuerte **en español**; en inglés, no invertir más (nada de ampliar a 60 diseños por ahora).
+- El veredicto sigue en **NO** con supuestos conservadores (42,0 % de referencia, 39,5 % en estrés). El riesgo dominante sigue siendo el canal Etsy-EN del 1.er sector.
+
+**Bloqueos (🔴)**:
+1. Cambiar la rama por defecto a `claude/confident-tesla-y1uhg2`, o fusionar su PR.
+2. Elegir la idea (pendiente desde el Día 4).
+3. Cuando toque: revisión ética de los textos del pack de psicólogos **y del calendario**.
+
+**Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, maquetas SVG de las plantillas #1, #2 y #4 de psicólogos (reutilizar `producto/maquetas/maquetas.py`).
