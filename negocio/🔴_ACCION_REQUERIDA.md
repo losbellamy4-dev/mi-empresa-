@@ -1,6 +1,6 @@
 # 🔴 ACCIÓN REQUERIDA (actualizado el Día 22, 2026-11-30)
 
-> ⚠️ **URGENTE: la sesión sigue arrancando en el Día 1 (14.ª vez el 30-nov).** Hoy se detectó al inicio y no se perdió el día, pero cada vez gasta tiempo. **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-y1uhg2`** (incluye todo hasta el Día 22). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#9).
+> ⚠️ **URGENTE: la sesión sigue arrancando en el Día 1 (14.ª vez el 30-nov).** Hoy se detectó al inicio y no se perdió el día, pero cada vez gasta tiempo. **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-y1uhg2`** (incluye todo hasta el Día 22; PR #15: https://github.com/losbellamy4-dev/mi-empresa-/pull/15). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#9).
 >
 > Mientras no se haga, cada sesión empieza en el Día 1 y la mayoría de los días se pierden.
 >
