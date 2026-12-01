@@ -1,5 +1,7 @@
 # Lista larga de ideas y primer filtro (2026-10-19)
 
+> **Actualización día 2 (2026-12-01):** L5 y L10 descartadas; L7 y L8 pasan a ser complementos de L1. Ver puntuación en `04_DEMANDA_Y_COMPETENCIA.md`.
+
 Filtros F1–F8 definidos en `00_CRITERIOS.md`. ✅ pasa · ❌ no pasa · ⚠️ dudoso (requiere más investigación).
 
 | ID | Idea | F1 coste | F2 1 persona | F3 sin stock | F4 sin licencia | F5 techo ≥500 € | F6 legal (adulto) | F7 automatizable | F8 creíble | Resultado |
