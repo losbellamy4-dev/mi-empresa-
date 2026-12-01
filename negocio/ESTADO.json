@@ -1,12 +1,15 @@
 {
   "fase": 1,
-  "dia_global": 2,
+  "dia_global": 3,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": null,
-  "ultima_sesion": "2026-10-19",
-  "hecho_ultima_sesion": "Día 1: estructura creada; criterios de filtro fijados; investigación de plataformas/comisiones/edad; panorama de 6 modelos; lista larga de 12 ideas con primer filtro (7 pasan, 4 descartadas, 1 dudosa).",
-  "siguiente_tarea": "Validar demanda y competencia en español para L1, L3, L5 (luego L2, L7, L11); revisar EULA Minecraft (L10); verificar edad mínima en términos de Etsy/Payhip/Lemon Squeezy/Gumroad.",
-  "ideas_vivas": ["L1", "L2", "L3", "L5", "L7", "L8", "L11", "L10?"]
+  "ultima_sesion": "2026-12-01",
+  "hecho_ultima_sesion": "Día 2: demanda y competencia de L1, L2, L3, L5, L7, L11; datos oficiales de matrícula (ESO, Bach, PAU, docentes); edad mínima verificada (Etsy permite 13-17 bajo cuenta del tutor); L5 y L10 descartadas; puntuación ponderada: L1 3,65 > L3 3,35 > L11 = L2 3,05.",
+  "siguiente_tarea": "Desempatar L11 vs L2 (o fusionar L1+L11 en 'kit PAU/ESO'; o L2 reorientada a finanzas para adolescentes); cerrar TAM/SAM/SOM de las 3 finalistas; redactar investigacion/FINALISTAS.md con recomendación y abrir decision_pendiente para el humano.",
+  "ideas_vivas": ["L1", "L3", "L11", "L2"],
+  "ideas_complemento": {"L7": "imán de tráfico gratuito para L1", "L8": "bonus dentro de L1"},
+  "ideas_descartadas": {"L4": "VeriFactu", "L5": "sin hueco (Canva gratis, megapacks)", "L6": "trabajo manual por venta", "L9": "ingresos por visita bajos", "L10": "EULA Minecraft prohíbe monetizar", "L12": "saturado"},
+  "nota_ritmo": "Las sesiones no están siendo diarias (día 1: 19-oct, día 2: 1-dic). Con ~5,5 meses hasta el 15-may-2027, conviene comprimir la Fase 1 y cerrar FINALISTAS en la próxima sesión."
 }
