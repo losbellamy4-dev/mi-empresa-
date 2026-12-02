@@ -24,3 +24,28 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos**: ninguno. Nada requiere al humano todavía.
 
 **Primera tarea de mañana**: validar demanda y competencia en español de L1 (planners de estudio), L3 (imprimibles educativos) y L5 (plantillas Canva para negocios locales).
+
+---
+
+## Día 2 — 2026-12-02 (Fase 1: Investigación)
+
+*Nota: han pasado ~6 semanas desde el día 1 (la tarea no se ejecutó entre medias). Se retoma sin pérdida de contexto.*
+
+**Avances**
+- Nuevo `investigacion/04_DEMANDA_Y_COMPETENCIA.md`: ronda 1 de demanda y competencia en español para L1, L3, L5, L11, con puntuación provisional.
+- Datos oficiales para TAM/SAM/SOM: 2.089.403 alumnos de ESO (2024-25), 806.178 docentes no universitarios (2025-26), 1,80 M empresas sin asalariados en España (INE, 2025).
+- Etsy: verificado que de 13 a 17 años se puede vender solo con cuenta del padre/tutor y datos financieros a su nombre → encaja con el diseño "todo a nombre del adulto".
+- L10 (Minecraft) **descartada**: la EULA prohíbe ganar dinero con mods/contenido de Mojang fuera del Marketplace oficial.
+
+**Decisiones / aprendizajes**
+- Ranking provisional: **L5 (plantillas Canva por vertical para negocios españoles) 3,50** > **L1 (planners ESO/Bach) 3,35** > L11 2,50 > L3 2,45. L2 sin validar aún.
+- L3 y L11 bajan: competencia gratuita masiva (portales de fichas, Wuolah, apps de IA que generan flashcards) y problema de credibilidad (F8).
+- Hueco común: la mayoría de la oferta en español es latinoamericana (precios en MXN, vocabulario LatAm). Un producto pensado **para España** (calendario escolar/comercial español) es diferenciable.
+- Riesgo de L1: precio bajo (2–7 €) y planners gratis en Canva → necesita bundle o volumen.
+
+**Limitaciones**
+- Etsy bloquea la lectura automática (403): no hay recuentos de ventas de competidores. Falta volumen de búsqueda.
+
+**Bloqueos**: ninguno. Nada requiere al humano todavía.
+
+**Primera tarea de mañana**: validar L2 y L7; elegir 2–3 verticales concretos para L5 y contar competidores en cada uno.
