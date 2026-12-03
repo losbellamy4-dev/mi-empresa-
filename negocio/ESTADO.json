@@ -1,12 +1,13 @@
 {
   "fase": 1,
-  "dia_global": 2,
+  "dia_global": 3,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": null,
-  "ultima_sesion": "2026-10-19",
-  "hecho_ultima_sesion": "Día 1: estructura creada; criterios de filtro fijados; investigación de plataformas/comisiones/edad; panorama de 6 modelos; lista larga de 12 ideas con primer filtro (7 pasan, 4 descartadas, 1 dudosa).",
-  "siguiente_tarea": "Validar demanda y competencia en español para L1, L3, L5 (luego L2, L7, L11); revisar EULA Minecraft (L10); verificar edad mínima en términos de Etsy/Payhip/Lemon Squeezy/Gumroad.",
-  "ideas_vivas": ["L1", "L2", "L3", "L5", "L7", "L8", "L11", "L10?"]
+  "ultima_sesion": "2026-12-03",
+  "hecho_ultima_sesion": "Día 2: demanda y competencia de L1, L2, L3, L5, L11 (investigacion/04); edad mínima y licencias por plataforma (investigacion/05); L10 descartada (Minecraft prohíbe vender mods); hallado hueco fuerte para L1: planner con calendario escolar autonómico español.",
+  "siguiente_tarea": "Buscar una 3.ª finalista con ángulo distinto (familias de alumnos de ESO / FP / creadores jóvenes); TAM/SAM/SOM detallado de L1+L7; primera puntuación ponderada P1–P6 de todas las ideas vivas.",
+  "ideas_vivas": ["L1+L7+L8 (combo)", "L3", "L5", "L2", "L11", "nueva-3a-finalista?"],
+  "ranking_provisional": ["L1+L7+L8", "L3", "L5", "L11", "L2"]
 }

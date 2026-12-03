@@ -24,3 +24,28 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos**: ninguno. Nada requiere al humano todavía.
 
 **Primera tarea de mañana**: validar demanda y competencia en español de L1 (planners de estudio), L3 (imprimibles educativos) y L5 (plantillas Canva para negocios locales).
+
+---
+
+## Día 2 — 2026-12-03 (Fase 1: Investigación)
+
+*(Nota: la sesión anterior fue el 2026-10-19; la tarea programada no corrió entre medias. Se retoma sin pérdida de estado.)*
+
+**Avances**
+- `investigacion/04_DEMANDA_Y_COMPETENCIA.md`: demanda, competencia y hueco de L1, L2, L3, L5, L11 (+ notas de L7, L8, L10), con fuentes.
+- `investigacion/05_EDAD_Y_LICENCIAS.md`: Etsy permite vender a 13–17 años **con cuenta y datos de cobro del tutor** [V]; Gumroad exige edad legal para contratar; Sellfy 18+; Canva solo permite vender plantillas con contenido Pro como enlace.
+- L10 (Minecraft) **descartada**: las guías oficiales prohíben vender mods.
+- Primer borrador de TAM/SAM/SOM para L1: 2,79 M alumnos ESO+Bach [V] → SOM conservador 70–280 compradores/año [E].
+
+**Hallazgo clave**
+- No existe (que haya encontrado) ningún planner con el **calendario escolar de cada comunidad autónoma**. Los calendarios oficiales se publican en mayo–junio → el del curso 2027-28 encaja justo tras la entrega (15-may-2027) y antes del pico de vuelta al cole (agosto–septiembre de 2027).
+- Combo candidato: **herramienta web gratis "tu calendario escolar + horario" (L7) → planner de pago localizado (L1) + guía de estudio de regalo (L8).**
+
+**Aprendizaje honesto**
+- En el extremo bajo de mi estimación, L1 NO llega a 500 €. Todo depende del canal de tráfico (Etsy + búsqueda + TikTok del propio dueño). Así lo tendrá que reflejar el simulador.
+- L3, L5, L2 y L11 pierden puntos porque el comprador es un adulto que pide credibilidad profesional, o porque hay mucha competencia gratuita.
+- Limitación: Etsy bloquea la lectura automática (HTTP 403), así que no se han podido contar reseñas directamente.
+
+**Bloqueos**: ninguno. No hace falta nada del humano todavía.
+
+**Primera tarea de mañana**: buscar una 3.ª finalista con otro ángulo (recursos para familias de ESO, FP o creadores jóvenes) y hacer la primera puntuación ponderada P1–P6.
