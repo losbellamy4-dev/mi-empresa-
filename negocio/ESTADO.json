@@ -1,13 +1,13 @@
 {
   "fase": 2,
-  "dia_global": 23,
+  "dia_global": 24,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": "Elegir idea A/B/C. Recomendación Día 8: B como catálogo (inmobiliarias + psicólogos, 17/29 €) vendido en web ES (Payhip) + Etsy con anuncios en español E INGLÉS. Ver 🔴_ACCION_REQUERIDA.md. Responder en negocio/RESPUESTA_HUMANO.md.",
-  "ultima_sesion": "2026-11-30",
-  "hecho_ultima_sesion": "Día 22: fast-forward a uuuhxr al inicio (14.ª vez en Día 1, sin pérdida). Estrés psicólogos Etsy-EN (dia21.py): ×0,3 → 39,5 % (−2,5 pp), ×0 → 35,4 %, solo inmobiliarias 32,2 %. Calendario de 30 días de psicólogos (producto/calendario_psicologos/, PDF ES/EN) con validación deontológica automática. Corregido 'carrusel' sin traducir en el calendario EN de inmobiliarias.",
-  "siguiente_tarea": "1) ANTES DE NADA: git fetch de todas las ramas y ponerse sobre la más avanzada (mayor dia_global); revisar RESPUESTA_HUMANO. 2) Maquetas SVG de las plantillas #1, #2 y #4 de psicólogos reutilizando producto/maquetas/maquetas.py (paletas calma/lavanda/terracota). 3) Verificar redacción oficial del 024 y si la publicidad sanitaria autonómica exige nº de registro del centro.",
+  "ultima_sesion": "2026-12-04",
+  "hecho_ultima_sesion": "Día 23: arranque en Día 1 por 18.ª vez (las sesiones del 1, 2 y 3-dic rehicieron el Día 2 sin detectarlo: ramas 7o13j0, 3kpzw6, kfran5, PR #16–#18, descartadas). Fast-forward a y1uhg2. Maquetas SVG de psicólogos #1 (4), #2 (carrusel 7), #4 (2) en producto/maquetas_psicologos/ (78 SVG, validación de deontología, nº colegiado y contraste WCAG). Verificado 024 (Ministerio de Sanidad) y que la publicidad sanitaria exige nº de registro autonómico → hueco opcional. Simulador de referencia reproduce 42,0 %.",
+  "siguiente_tarea": "1) ANTES DE NADA: git fetch y ponerse sobre la rama con mayor dia_global (hoy claude/confident-tesla-hg2jth); revisar RESPUESTA_HUMANO en todas las ramas. 2) Maquetas de psicólogos #3, #5–#10 (resto del pack, 25 diseños) en maquetas_psi.py. 3) Añadir a la guía del comprador el recuadro de buenas prácticas éticas + 'comprueba la normativa de publicidad sanitaria de tu comunidad'.",
   "finalistas": {
     "A": "L13+L7 opositores",
     "B": "L5 inmobiliarias",
@@ -19,7 +19,7 @@
     "B": 0.35,
     "C": 0.23
   },
-  "nota_ramas": "Línea principal: 5cc7e21 → lauy9y (D2) → ise0l1 (D3) → fnmjjw (D4) → bb8zsu (D5) → wrrkun (D6) → e2k4ce (D7) → 2loft6 (D8). Todas las demás ramas confident-tesla-* son Días 2 duplicados (descartados). Rama por defecto (2gx72p) sigue en el Día 1. → 9sf6u8 (D9). Duplicados D2 adicionales: uph903, 1zg9sz, lfcc0k (13–15 nov). → 2hgi05 (D10). → tkfnj4 (D11; su commit de Día 2 duplicado queda en el historial pero anulado: el árbol es el de 2hgi05 + Día 11). → ucgjlr (D12, integra tkfnj4 por fast-forward/merge). → sff658 (D13). → b5hizx (D14, fast-forward desde sff658). → rzx5pl (D15: merge de b5hizx; el árbol es igual al de b5hizx más el registro del Día 15). → bc2ql2 (D16: merge de rzx5pl que conserva su árbol + registro; su Día 2 duplicado queda anulado). → dcbtqp (D17: merge de bc2ql2 que conserva su árbol; su Día 2 duplicado queda anulado). → lilbm4 (D18: fast-forward desde dcbtqp, sin duplicado). → ivpvmb (D19: fast-forward desde lilbm4, sin duplicado). → npcn86 (D20: fast-forward desde ivpvmb, sin duplicado). → uuuhxr (D21: merge -s ours de npcn86; su Día 2 duplicado queda anulado). → y1uhg2 (D22: fast-forward desde uuuhxr, sin duplicado).",
+  "nota_ramas": "Línea principal: 5cc7e21 → lauy9y (D2) → ise0l1 (D3) → fnmjjw (D4) → bb8zsu (D5) → wrrkun (D6) → e2k4ce (D7) → 2loft6 (D8). Todas las demás ramas confident-tesla-* son Días 2 duplicados (descartados). Rama por defecto (2gx72p) sigue en el Día 1. → 9sf6u8 (D9). Duplicados D2 adicionales: uph903, 1zg9sz, lfcc0k (13–15 nov). → 2hgi05 (D10). → tkfnj4 (D11; su commit de Día 2 duplicado queda en el historial pero anulado: el árbol es el de 2hgi05 + Día 11). → ucgjlr (D12, integra tkfnj4 por fast-forward/merge). → sff658 (D13). → b5hizx (D14, fast-forward desde sff658). → rzx5pl (D15: merge de b5hizx; el árbol es igual al de b5hizx más el registro del Día 15). → bc2ql2 (D16: merge de rzx5pl que conserva su árbol + registro; su Día 2 duplicado queda anulado). → dcbtqp (D17: merge de bc2ql2 que conserva su árbol; su Día 2 duplicado queda anulado). → lilbm4 (D18: fast-forward desde dcbtqp, sin duplicado). → ivpvmb (D19: fast-forward desde lilbm4, sin duplicado). → npcn86 (D20: fast-forward desde ivpvmb, sin duplicado). → uuuhxr (D21: merge -s ours de npcn86; su Día 2 duplicado queda anulado). → y1uhg2 (D22: fast-forward desde uuuhxr, sin duplicado). Duplicados D2 sin detectar: 7o13j0, 3kpzw6, kfran5 (1–3 dic, PR #16–#18). → hg2jth (D23: fast-forward desde y1uhg2, sin duplicado).",
   "prob_500_fase2_v1": {
     "A": 0.222,
     "B": 0.386,
@@ -38,7 +38,7 @@
     "escalera de 4 € en Etsy"
   ],
   "segundo_sector_B": "psicólogos (reserva: fisioterapia) — especificación en investigacion/17_ESPEC_PACK_PSICOLOGOS.md",
-  "rama_mas_avanzada": "claude/confident-tesla-y1uhg2",
+  "rama_mas_avanzada": "claude/confident-tesla-hg2jth",
   "prob_500_fase2_v4": {
     "BB_etsyES": 0.416,
     "BB_hotmart": 0.318,
@@ -111,5 +111,22 @@
     "psi_0.3_en_y_es": 0.386,
     "solo_inmob": 0.322,
     "fuente": "simulador/resultados/dia21.md"
+  },
+  "maquetas_psicologos": {
+    "hechas": [
+      "#1 (4)",
+      "#2 (7 diapositivas)",
+      "#4 (2)"
+    ],
+    "pendientes": [
+      "#3",
+      "#5",
+      "#6",
+      "#7",
+      "#8",
+      "#9",
+      "#10"
+    ],
+    "ruta": "producto/maquetas_psicologos/"
   }
 }

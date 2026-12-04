@@ -23,10 +23,10 @@ El **Código Deontológico del Psicólogo** (versión del COP Madrid, con las mo
 | #7 Testimonio de cliente | **Mito vs. realidad** y **preguntas frecuentes** | Los testimonios de pacientes chocan con el secreto profesional (art. 45) y crean expectativas (art. 32) |
 | Textos de ejemplo con promesas ("¡VENDIDO!") | Textos neutros e informativos, sin verbos de resultado (nada de "cura", "elimina", "garantiza" ni "en X sesiones") | Arts. 32 y 51 |
 | Logo y contacto | Logo, contacto **y un hueco fijo de "Nº de colegiado/a"** en el pie de cada diseño (el cliente puede borrarlo) | Art. 51: titulación clara |
-| — | **Hueco opcional de línea de crisis** en el pie de los posts de psicoeducación: ES "Si estás en crisis, llama al 024 o al 112"; EN "If you are in crisis, contact your local emergency number" | Buena práctica; el 024 es la línea de atención a la conducta suicida en España [E: conocido, verificar redacción oficial antes de vender] |
+| — | **Hueco opcional de línea de crisis** en el pie de los posts de psicoeducación: ES "Si estás en crisis, llama al 024 o al 112"; EN "If you are in crisis, contact your local emergency number" | Buena práctica; el 024 es la línea de atención a la conducta suicida en España [V, verificado el Día 23: la página oficial del Ministerio de Sanidad lo llama "024. Línea de atención a la conducta suicida", gratuita, confidencial y 24 h; en emergencias vitales, 112 ([sanidad.gob.es/linea024](https://www.sanidad.gob.es/linea024/home.htm)). Texto usado: "¿Pensamientos de suicidio? Llama al 024 (gratuito, 24 h). Si hay una emergencia, llama al 112."] |
 
 🔴 **Antes de vender**, un adulto (o mejor, un psicólogo colegiado conocido) revisa los textos de ejemplo. Coste: 0 €, unos 20 minutos.
-⚠️ **Pendiente de verificar [E]:** las normas autonómicas de publicidad sanitaria pueden exigir el **número de registro sanitario del centro** en la publicidad de los psicólogos sanitarios. El pack pone un hueco para él y no afirma que sea obligatorio.
+⚠️ **Pendiente de verificar [E]:** las normas autonómicas de publicidad sanitaria pueden exigir el **número de registro sanitario del centro** en la publicidad de los psicólogos sanitarios. El pack pone un hueco para él y no afirma que sea obligatorio. **Día 23 [S]:** la normativa de publicidad sanitaria exige consignar el número de registro que da la autoridad sanitaria autonómica ([INAP](https://laadministracionaldia.inap.es/noticia.asp?id=1208751)); cada comunidad tiene su decreto (p. ej. Murcia, Decreto 7/2021; Aragón, Decreto 175/2024). Decisión: hueco opcional "Nº reg. sanitario [ ] (si aplica)" en #1 y una línea en la guía del comprador que diga "comprueba la normativa de tu comunidad". No se afirma nada más.
 
 ---
 
@@ -81,7 +81,7 @@ El **Código Deontológico del Psicólogo** (versión del COP Madrid, con las mo
 3. **Ventaja del dueño:** baja en este sector (un adolescente no es psicólogo). Se compensa porque el producto es **diseño**, no contenido clínico.
 
 ## 7. Orden de construcción (Fase 3, solo si se elige B y la prueba de Etsy-EN del 1.er sector sale ✅ o 🟡) [E]
-1. #1, #2, #4 (lo más distinto de inmobiliarias) → maquetas SVG reutilizando `maquetas.py`.
+1. #1, #2, #4 (lo más distinto de inmobiliarias) → maquetas SVG reutilizando `maquetas.py`. **Hecho el Día 23**: `producto/maquetas_psicologos/` (78 SVG, validación automática de deontología y contraste).
 2. Calendario del sector (#11).
 3. Resto (#3, #5–#10).
 4. Anuncio ancla del sector en Etsy-EN y en la web.

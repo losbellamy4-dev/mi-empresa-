@@ -516,3 +516,34 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 3. Cuando toque: revisión ética de los textos del pack de psicólogos **y del calendario**.
 
 **Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, maquetas SVG de las plantillas #1, #2 y #4 de psicólogos (reutilizar `producto/maquetas/maquetas.py`).
+
+---
+
+## Día 23 — 2026-12-04 (Fase 2, preparando Fase 3: maquetas del 2.º sector)
+
+**Continuidad**
+- La sesión volvió a arrancar en el **Día 1** (18.ª vez, rama `hg2jth`). Lo detecté al inicio con `git fetch` e hice fast-forward a `y1uhg2` (Día 22).
+- **Las tres sesiones anteriores (1, 2 y 3 de diciembre) no lo detectaron** y rehicieron el Día 2: ramas `7o13j0`, `3kpzw6` y `kfran5` (PR #16, #17 y #18). Son duplicados, quedan descartados y no se fusionan. Se perdieron **tres días seguidos**.
+- No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **Maquetas SVG del pack de psicólogos** (`producto/maquetas_psicologos/maquetas_psi.py`, 78 SVG + `index.html`), las tres plantillas más distintas de inmobiliarias (espec. §7.1):
+  - #1 Preséntate: 4 diseños; el C es **sin foto**, para quien no quiere mostrar su cara;
+  - #2 Carrusel de psicoeducación: 7 diapositivas, con ejemplo editable sobre el sueño, aviso "no sustituye a una consulta" y pie de línea de crisis;
+  - #4 Mito vs. realidad: 2 diseños, que sustituyen al testimonio.
+  - Paletas propias: calma, lavanda y terracota.
+- **El script valida antes de generar**: palabras prohibidas (probado: "Te garantizo resultados" se rechaza), nº de colegiado en #1 y #4, aviso y línea de crisis en el cierre del carrusel, y contraste WCAG (blanco sobre el acento entre 4,58 y 5,64).
+- **Verificado el 024** en la página oficial del Ministerio de Sanidad: "Línea de atención a la conducta suicida", gratuita, confidencial y 24 h; en emergencias, 112. La especificación pasa de [E] a [V].
+- **Publicidad sanitaria [S]**: la normativa exige poner el número de registro que da la comunidad autónoma, y cada comunidad tiene su decreto (Murcia 7/2021, Aragón 175/2024). Decisión: un hueco opcional "Nº reg. sanitario [ ] (si aplica)" en #1. Queda pendiente añadir un aviso en la guía.
+- **Punto de control del simulador**: volví a correr `dia21.py` y reproduce la referencia (**42,0 %**). Las maquetas no cambian ningún parámetro del modelo, así que no hay cifra nueva.
+
+**Aprendizaje**
+- Con este sector conviene que las reglas sean **código que se niega a generar**, no notas: así los textos de ejemplo nunca pueden saltarse la deontología, aunque los toque otra sesión.
+- El veredicto sigue en **NO** con supuestos conservadores (42,0 %). El riesgo dominante sigue siendo el canal Etsy-EN del 1.er sector. El mayor riesgo operativo es la **continuidad**: 3 de las últimas 4 sesiones se han perdido.
+
+**Bloqueos (🔴)**:
+1. **Urgente:** cambiar la rama por defecto a `claude/confident-tesla-hg2jth`, o fusionar su PR.
+2. Elegir la idea (pendiente desde el Día 4).
+3. Cuando toque: revisión ética de los textos del pack de psicólogos, del calendario y de las maquetas.
+
+**Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, maquetas de psicólogos #3 y #5–#10.

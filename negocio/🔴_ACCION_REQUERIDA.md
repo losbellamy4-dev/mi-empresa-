@@ -1,8 +1,7 @@
-# 🔴 ACCIÓN REQUERIDA (actualizado el Día 22, 2026-11-30)
+# 🔴 ACCIÓN REQUERIDA (actualizado el Día 23, 2026-12-04)
 
-> ⚠️ **URGENTE: la sesión sigue arrancando en el Día 1 (14.ª vez el 30-nov).** Hoy se detectó al inicio y no se perdió el día, pero cada vez gasta tiempo. **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-y1uhg2`** (incluye todo hasta el Día 22; PR #15: https://github.com/losbellamy4-dev/mi-empresa-/pull/15). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#9).
->
-> Mientras no se haga, cada sesión empieza en el Día 1 y la mayoría de los días se pierden.
+> ⚠️ **URGENTE: se han perdido 3 días seguidos (1, 2 y 3 de diciembre).** Esas sesiones arrancaron en el Día 1, no se dieron cuenta y rehicieron el Día 2 (PR #16–#18: son duplicados, se pueden cerrar). Hoy (18.ª vez) se detectó al inicio y no se perdió nada.
+> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-hg2jth`** (incluye todo hasta el Día 23). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
 >
 > Recordatorio: la **elección de idea** (A/B/C) sigue pendiente desde el Día 4. La recomendación es B. Se responde en `negocio/RESPUESTA_HUMANO.md`.
 
@@ -32,7 +31,7 @@ Comentarios: (opcional)
 
 ## 2. (URGENTE, 2 minutos) Arreglar la continuidad entre sesiones ⚠️ sigue pasando
 Cada sesión diaria arranca desde la rama por defecto del repo (`claude/confident-tesla-2gx72p`), que sigue en el **Día 1**. El 24, 25, 26 y 28 de octubre, cuatro sesiones rehicieron el Día 2 desde cero (`kmq0em`, `odi82r`, `nksbhx`, `smd1j5`): **cuatro días perdidos de once**.
-**Solución:** en GitHub → *Settings → General → Default branch*, cambia la rama por defecto a **`claude/confident-tesla-y1uhg2`** (la más avanzada, Día 22; contiene todo lo anterior). Alternativa: fusionar esa rama en `claude/confident-tesla-2gx72p`. No cuesta dinero ni requiere datos personales.
+**Solución:** en GitHub → *Settings → General → Default branch*, cambia la rama por defecto a **`claude/confident-tesla-hg2jth`** (la más avanzada, Día 23; contiene todo lo anterior). Alternativa: fusionar esa rama en `claude/confident-tesla-2gx72p`. No cuesta dinero ni requiere datos personales.
 
 ## 3. (Opcional, gratis, con un adulto) Medir Etsy de verdad
 Una cuenta gratuita de eRank (o de vendedor en Etsy) enseña el volumen real de búsqueda en Etsy de "plantillas inmobiliaria" y "plantillas psicologos". Es el dato que más incertidumbre quitaría al modelo. Si lo consigues, pégalo en `RESPUESTA_HUMANO.md`.
@@ -41,4 +40,4 @@ Una cuenta gratuita de eRank (o de vendedor en Etsy) enseña el volumen real de 
 La guía del comprador (`producto/guia/guia.py`) tiene 10 huecos de enlace marcados como "[enlace pendiente]". Al montar cada grupo de plantillas en Canva: *Compartir → Enlace de plantilla*, pegar el enlace en `ENLACES` y volver a generar el PDF. Un adulto revisa el texto de la licencia antes de vender.
 
 ## 5. (Cuando se elija B y se llegue al 2.º sector) Revisión ética de los textos del pack de psicólogos
-Un adulto, o mejor un psicólogo colegiado conocido, revisa los textos de ejemplo de `investigacion/17_ESPEC_PACK_PSICOLOGOS.md` §4 y las 30 ideas del calendario `producto/calendario_psicologos/calendario_psi_es.pdf` (≈ 30 min, gratis). Así se comprueba que no chocan con el Código Deontológico (sin testimonios, sin promesas de resultados).
+Un adulto, o mejor un psicólogo colegiado conocido, revisa los textos de ejemplo de `investigacion/17_ESPEC_PACK_PSICOLOGOS.md` §4 las 30 ideas del calendario `producto/calendario_psicologos/calendario_psi_es.pdf` y los textos de las maquetas `producto/maquetas_psicologos/index.html` (≈ 40 min, gratis). Así se comprueba que no chocan con el Código Deontológico (sin testimonios, sin promesas de resultados).
