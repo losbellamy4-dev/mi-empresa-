@@ -83,7 +83,7 @@ El **Código Deontológico del Psicólogo** (versión del COP Madrid, con las mo
 ## 7. Orden de construcción (Fase 3, solo si se elige B y la prueba de Etsy-EN del 1.er sector sale ✅ o 🟡) [E]
 1. #1, #2, #4 (lo más distinto de inmobiliarias) → maquetas SVG reutilizando `maquetas.py`. **Hecho el Día 23**: `producto/maquetas_psicologos/` (78 SVG, validación automática de deontología y contraste).
 2. Calendario del sector (#11).
-3. Resto (#3, #5–#10).
+3. Resto (#3, #5–#10). **Hecho el Día 24**: pack completo, 174 SVG; la validación exige honorarios en #5, "no es un tratamiento" en #7 y rechaza urgencia artificial. Recuadro ético de la guía: `producto/guia/recuadro_etico_psicologos.md`.
 4. Anuncio ancla del sector en Etsy-EN y en la web.
 
 ## 8. Lo que la tarea automática NO puede hacer

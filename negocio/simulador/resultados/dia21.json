@@ -9,7 +9,7 @@
   "prob_500": 0.420125,
   "prob_0_ventas": 0.07125,
   "ventas_mediana": 32.0,
-  "media": 998.2273364188002
+  "media": 998.2273364188017
  },
  "psi_en_0.3": {
   "desc": "Estrés: psicólogos Etsy-EN ×0,3",
@@ -19,7 +19,7 @@
   "prob_500": 0.394875,
   "prob_0_ventas": 0.076,
   "ventas_mediana": 30.0,
-  "media": 885.7746989846898
+  "media": 885.7746989846901
  },
  "psi_en_0.0": {
   "desc": "Extremo: el pack de psicólogos no vende en Etsy-EN",
@@ -29,7 +29,7 @@
   "prob_500": 0.354125,
   "prob_0_ventas": 0.07125,
   "ventas_mediana": 25.0,
-  "media": 740.1863804154938
+  "media": 740.1863804154959
  },
  "psi_en_0.3_es_0.3": {
   "desc": "Estrés doble: psicólogos ×0,3 en Etsy-EN y en Etsy-ES/web",
@@ -39,7 +39,7 @@
   "prob_500": 0.3865,
   "prob_0_ventas": 0.0725,
   "ventas_mediana": 28.0,
-  "media": 869.7814686179738
+  "media": 869.7814686179753
  },
  "solo_inmob": {
   "desc": "Sin 2.º sector: solo inmobiliarias (Etsy-ES/web + Etsy-EN)",
@@ -49,6 +49,6 @@
   "prob_500": 0.321875,
   "prob_0_ventas": 0.0905,
   "ventas_mediana": 21.0,
-  "media": 663.9597352799585
+  "media": 663.9597352799587
  }
 }

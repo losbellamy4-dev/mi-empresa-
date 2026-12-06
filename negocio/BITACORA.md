@@ -547,3 +547,36 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 3. Cuando toque: revisión ética de los textos del pack de psicólogos, del calendario y de las maquetas.
 
 **Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, maquetas de psicólogos #3 y #5–#10.
+
+---
+
+## Día 24 — 2026-12-06 (Fase 2, preparando Fase 3: pack de psicólogos completo)
+
+**Continuidad**
+- La sesión volvió a arrancar en el **Día 1** (19.ª vez, rama `ck5g3u`). Detectado al inicio con `git fetch`; fast-forward a `hg2jth` (Día 23).
+- La sesión del **5 de diciembre** (`iq23s7`) no lo detectó y rehízo el Día 2: duplicado, descartado. Otro día perdido.
+- No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **Maquetas de psicólogos #3 y #5–#10** en `producto/maquetas_psicologos/maquetas_psi.py` → el pack queda **completo**: 29 SVG por paleta e idioma, **174 SVG**, 34 diseños por idioma (contando los 12 iconos).
+  - #3 Frase: A autoría conocida ("Conócete a ti mismo", inscripción de Delfos), B frase propia firmada, C tarjeta con marco.
+  - #5 FAQ: 2 posts + 2 stories, con honorarios siempre visibles.
+  - #6 Días: 10 de octubre (Día Mundial de la Salud Mental) + 2 con fecha editable y nota "comprobar fuente".
+  - #7 Bienestar: pasos y círculo de respiración 4/6, con "No es un tratamiento".
+  - #8 Cita: 2 stories sin urgencia artificial (una con hueco para el sticker de enlace).
+  - #9 Modalidades e #10 hoja de 12 iconos propios del sector.
+- **Validación ampliada** (el script se niega a generar si falla): honorarios en #5 (art. 54), aviso en #7, nº de colegiado en todos los diseños salvo el interior del carrusel y los iconos, y nueva lista de **urgencia artificial** ("date prisa", "solo hoy", "plazas limitadas"…). Probado: ambos casos se rechazan.
+- Revisión visual de las hojas ES (calma) y EN (lavanda) con capturas: sin desbordes; corregida una hoja decorativa que tapaba el logo en 6c.
+- **Recuadro "Buenas prácticas éticas al publicar"** ES/EN redactado (`producto/guia/recuadro_etico_psicologos.md`), con "comprueba la normativa de publicidad sanitaria de tu comunidad". Aún no está dentro de un PDF: `guia.py` solo genera la guía de inmobiliarias.
+- **Punto de control del simulador**: `dia21.py` reproduce la referencia (**42,0 %**). Las maquetas no cambian parámetros.
+
+**Aprendizaje**
+- Con todo el pack maquetado, el cuello de botella ya no es el diseño de referencia: es **la elección de idea** (pendiente desde el Día 4) y **la continuidad** (4 de las últimas 6 sesiones perdidas).
+- El veredicto sigue en **NO** con supuestos conservadores (42,0 %).
+
+**Bloqueos (🔴)**:
+1. **Urgente:** cambiar la rama por defecto a `claude/confident-tesla-ck5g3u`, o fusionar su PR.
+2. Elegir la idea (pendiente desde el Día 4).
+3. Cuando toque: revisión ética de los textos del pack de psicólogos (ahora también #3, #5–#10 y el recuadro).
+
+**Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, parametrizar `guia.py` por sector y generar la guía del pack de psicólogos con el recuadro ético.
