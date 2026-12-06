@@ -1,7 +1,7 @@
 # 🔴 ACCIÓN REQUERIDA (actualizado el Día 24, 2026-12-06)
 
 > ⚠️ **URGENTE: se siguen perdiendo días. El 5 de diciembre se perdió otro (rama `iq23s7`, Día 2 duplicado); antes, el 1, 2 y 3 de diciembre.** Esas sesiones arrancaron en el Día 1, no se dieron cuenta y rehicieron el Día 2 (PR #16–#18: son duplicados, se pueden cerrar). Hoy (18.ª vez) se detectó al inicio y no se perdió nada.
-> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-ck5g3u`** (incluye todo hasta el Día 24; ver su PR más reciente). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
+> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-ck5g3u`** (incluye todo hasta el Día 24; PR #21: https://github.com/losbellamy4-dev/mi-empresa-/pull/21). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
 >
 > Recordatorio: la **elección de idea** (A/B/C) sigue pendiente desde el Día 4. La recomendación es B. Se responde en `negocio/RESPUESTA_HUMANO.md`.
 
