@@ -1,13 +1,16 @@
-// guia_*.html → guia_*.pdf (A4). Uso: node pdf.js
+// guia_*.html → guia_*.pdf (A4). Uso: node pdf.js  (convierte todas las guías generadas por guia.py)
 const { chromium } = require('playwright');
+const fs = require('fs');
 const path = require('path');
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage();
-  for (const l of ['es', 'en']) {
-    await p.goto('file://' + path.join(__dirname, `guia_${l}.html`), { waitUntil: 'networkidle' }).catch(() => {});
+  const htmls = fs.readdirSync(__dirname).filter(f => /^guia_.*\.html$/.test(f)).sort();
+  for (const f of htmls) {
+    await p.goto('file://' + path.join(__dirname, f), { waitUntil: 'networkidle' }).catch(() => {});
     await p.evaluate(() => document.fonts.ready);
-    await p.pdf({ path: path.join(__dirname, `guia_${l}.pdf`), format: 'A4', printBackground: true, preferCSSPageSize: true });
-    console.log(`guia_${l}.pdf`);
+    const out = f.replace(/\.html$/, '.pdf');
+    await p.pdf({ path: path.join(__dirname, out), format: 'A4', printBackground: true, preferCSSPageSize: true });
+    console.log(out);
   }
   await b.close();
 })();

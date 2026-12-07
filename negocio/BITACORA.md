@@ -580,3 +580,18 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 3. Cuando toque: revisión ética de los textos del pack de psicólogos (ahora también #3, #5–#10 y el recuadro).
 
 **Primera tarea de la próxima sesión**: `git fetch` **antes de nada** y ponerse sobre la rama más avanzada. Después, parametrizar `guia.py` por sector y generar la guía del pack de psicólogos con el recuadro ético.
+
+---
+
+## Día 25 — 2026-12-07 (Fase 2/3: preparación del 2.º sector de B)
+
+**Incidencia**: la sesión arrancó de nuevo en el Día 1 (rama `k2553p`, 20.ª vez) y esta vez **no lo detecté al inicio**: rehíce el Día 2 (≈35 min perdidos; commit 342741c, PR #22). Lo detecté al crear el PR (vi los PR #1–#21). Anulado con `merge -s ours` sobre `ck5g3u` (Día 24). Una idea útil de ese Día 2 duplicado, por si se reabre la Fase 1: la pregunta "¿quién tiene la tarjeta?" (alumnos no pagan; adultos sí) — ya estaba implícita en el descarte de C.
+
+**Avances**
+- `producto/guia/guia.py` parametrizada por sector: `python3 guia.py [inmobiliarias|psicologos|todos]`. Inmobiliarias sigue igual (solo cambia una regla CSS no usada).
+- **Guía del comprador del pack de psicólogos** generada: `guia_psi_es.pdf` y `guia_psi_en.pdf` (2 páginas A4; paleta «calma»; 10 grupos = 34 diseños comprobado; pasos adaptados sin fotos; recuadro «Buenas prácticas éticas al publicar» de `recuadro_etico_psicologos.md`; aviso y licencia adaptados a consulta/centro).
+- `pdf.js` ahora convierte todas las `guia_*.html`.
+
+**Bloqueos / humano**: siguen pendientes (1) arreglar la rama por defecto — URGENTE, hoy se perdió media sesión; (2) elegir idea A/B/C; (3) 🔴 revisión del recuadro ético por un adulto/psicólogo colegiado antes de vender.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `claude/confident-tesla-k2553p`); luego mockups de anuncio del pack de psicólogos.
