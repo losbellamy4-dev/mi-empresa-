@@ -24,3 +24,26 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos**: ninguno. Nada requiere al humano todavía.
 
 **Primera tarea de mañana**: validar demanda y competencia en español de L1 (planners de estudio), L3 (imprimibles educativos) y L5 (plantillas Canva para negocios locales).
+
+---
+
+## Día 2 — 2026-12-07 (Fase 1: Investigación)
+
+**Avances**
+- Nuevo `investigacion/04_DEMANDA_COMPETENCIA.md`: demanda, precios y competencia de L1, L2, L3, L5, L7, L11; tabla de edad mínima por plataforma; puntuación provisional.
+- Datos oficiales de mercado: ESO 2.089.403, Bachillerato 704.256, Primaria 2.707.302 alumnos y 792.378 docentes en España (curso 2024-25, La Moncloa).
+- Comisiones de TpT 2026 verificadas (Basic 29 $ + 55 %; Exclusive 59,95 $/año + 77,5 %).
+
+**Decisiones**
+- L10 (Minecraft) descartada: el EULA prohíbe vender mods; permisos revocables.
+- Añadida L3b: recursos de español (ELE) para profesores de EE.UU. (~7,4 M alumnos K-12 de español; dato antiguo). Es la mayor demanda *pagadora* encontrada, pero muy competida.
+- L11 y L7 pasan a "imán gratuito", no producto principal.
+
+**Aprendizaje honesto**
+- Pregunta clave: *¿quién tiene la tarjeta?* Los alumnos (público donde el dueño tiene ventaja) no pagan y tienen mucha alternativa gratis; los adultos (docentes, negocios) sí pagan, pero ahí el dueño tiene menos credibilidad.
+- Ninguna idea pasa de 3/5 todavía. No hay una ganadora clara: no conviene forzar finalistas antes de tiempo.
+- Confirmado: todas las plataformas exigen cuenta de adulto → todo a nombre del tutor.
+
+**Bloqueos**: ninguno. Nada requiere al humano todavía. (Nota: minecraft.net dio error 503; no afecta porque L10 está descartada.)
+
+**Primera tarea de mañana**: contar reseñas de los 10 primeros resultados en TpT ("Spanish games", "Spanish culture") y Etsy España ("planner estudiante"); empezar `05_TAM_SAM_SOM.md`.

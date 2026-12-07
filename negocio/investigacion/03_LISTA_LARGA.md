@@ -23,3 +23,9 @@ Filtros F1–F8 definidos en `00_CRITERIOS.md`. ✅ pasa · ❌ no pasa · ⚠�
 3. TAM/SAM/SOM honesto para las que sobrevivan (datos de matrícula en ESO/Bachillerato del Ministerio de Educación; nº de docentes; nº de micro-negocios).
 4. Revisar EULA de Minecraft para L10 (descartar o mantener).
 5. Verificar edad mínima en términos oficiales de Etsy, Payhip, Lemon Squeezy, Gumroad.
+
+## Actualización Día 2 (2026-12-07)
+- **L10 → DESCARTADA**: el EULA de Minecraft prohíbe vender mods y el uso comercial depende de permisos revocables (ver `04_DEMANDA_COMPETENCIA.md`).
+- **L3b → NUEVA, PASA**: recursos de español (ELE) para profesores de EE.UU. en TpT. Mayor demanda pagadora encontrada; muy competida.
+- **L11 y L7 → degradadas** a posibles imanes gratuitos, no producto principal.
+- **L8** se mantiene como bonus de L1.
