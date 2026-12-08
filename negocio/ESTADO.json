@@ -1,12 +1,19 @@
 {
   "fase": 1,
-  "dia_global": 2,
+  "dia_global": 3,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": null,
-  "ultima_sesion": "2026-10-19",
-  "hecho_ultima_sesion": "Día 1: estructura creada; criterios de filtro fijados; investigación de plataformas/comisiones/edad; panorama de 6 modelos; lista larga de 12 ideas con primer filtro (7 pasan, 4 descartadas, 1 dudosa).",
-  "siguiente_tarea": "Validar demanda y competencia en español para L1, L3, L5 (luego L2, L7, L11); revisar EULA Minecraft (L10); verificar edad mínima en términos de Etsy/Payhip/Lemon Squeezy/Gumroad.",
-  "ideas_vivas": ["L1", "L2", "L3", "L5", "L7", "L8", "L11", "L10?"]
+  "ultima_sesion": "2026-12-08",
+  "hecho_ultima_sesion": "Día 2: demanda/competencia ronda 1 (04_DEMANDA_Y_COMPETENCIA.md); edades verificadas (Etsy 13-17 con tutor titular, Hotmart 18+, Gumroad edad legal); L10 y L11 descartadas; L7 y L8 absorbidas en L1; puntuación preliminar (L1+ 3.55, L2 3.05, L5 2.90, L3 2.75).",
+  "siguiente_tarea": "Investigar candidatas nuevas L13 (planner docente ES) y L14 (Canva para academias/profes particulares); TAM/SAM/SOM honesto de L1 con datos de matrícula ESO/Bachillerato (nota avance 2025-26 del Ministerio); luego redactar FINALISTAS.md.",
+  "ideas_vivas": [
+    "L1+",
+    "L2",
+    "L5",
+    "L3",
+    "L13?",
+    "L14?"
+  ]
 }

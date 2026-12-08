@@ -23,3 +23,10 @@ Filtros F1–F8 definidos en `00_CRITERIOS.md`. ✅ pasa · ❌ no pasa · ⚠�
 3. TAM/SAM/SOM honesto para las que sobrevivan (datos de matrícula en ESO/Bachillerato del Ministerio de Educación; nº de docentes; nº de micro-negocios).
 4. Revisar EULA de Minecraft para L10 (descartar o mantener).
 5. Verificar edad mínima en términos oficiales de Etsy, Payhip, Lemon Squeezy, Gumroad.
+
+## Actualización Día 2 (2026-12-08)
+- **L10 → DESCARTADA**: permisos de Mojang revocables sin aviso; venta de mods limitada a plataformas aprobadas (ver `04_DEMANDA_Y_COMPETENCIA.md`).
+- **L11 → DESCARTADA**: PAU competencial, temario distinto por comunidad, mazos gratis en AnkiWeb, riesgo de errores de contenido. Se reaprovecha como plantilla de flashcards dentro de L1.
+- **L8 → absorbida en L1** como bonus (guía corta de técnicas de estudio).
+- **L7 → absorbida en L1** como imán de tráfico (herramienta gratis).
+- Vivas para puntuar: **L1, L2, L3, L5** (+ L1 ampliada con L7/L8). Puntuación preliminar en `05_PUNTUACION_PRELIMINAR.md`.
