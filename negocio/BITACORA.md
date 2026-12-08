@@ -595,3 +595,24 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos / humano**: siguen pendientes (1) arreglar la rama por defecto — URGENTE, hoy se perdió media sesión; (2) elegir idea A/B/C; (3) 🔴 revisión del recuadro ético por un adulto/psicólogo colegiado antes de vender.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `claude/confident-tesla-k2553p`); luego mockups de anuncio del pack de psicólogos.
+
+---
+
+## Día 26 — 2026-12-08 (Fase 2/3: preparación del 2.º sector de B)
+
+**Incidencia**: la sesión arrancó otra vez en el Día 1 (rama `g63g2w`, 21.ª vez) y rehice el Día 2 (≈ media sesión; commit 8675d68) antes de verlo al crear el PR. Anulado con `merge -s ours` sobre `k2553p` (Día 25). Del Día 2 duplicado no sale nada nuevo que no estuviera ya (edades de Etsy/Hotmart ya verificadas; L10/L11 ya descartadas).
+- No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **Mockups del anuncio del pack de psicólogos**: `producto/mockups/mockups_psi.py` → 7 imágenes × ES/EN (`png/psi_*.png`), misma composición que el pack de inmobiliarias con la paleta «calma». Revisadas visualmente en una hoja de contacto: sin desbordes.
+  - El script valida palabras prohibidas y que el recuento de SVG cuadre con "34 diseños". Al probarlo detectó que yo había contado el carrusel como 7 diseños (salían 40); se corrige a 1 diseño de 7 diapositivas, como en la guía.
+- **Texto del anuncio Etsy ES/EN**: `producto/anuncio_psicologos.py` → `producto/ANUNCIO_PSICOLOGOS.md`. Títulos 125/140 (EN) y 130/140 (ES), 13 etiquetas ≤ 20 en cada idioma, descripción con el diferenciador ético y avisos ("no es consejo clínico", fotos no incluidas). Probado: si se mete "resultados garantizados" se rechaza.
+- **Punto de control del simulador**: `dia21.py` reproduce la referencia (**42,0 %**). Los mockups y el texto no cambian parámetros.
+
+**Aprendizaje**
+- El pack de psicólogos ya tiene todo lo necesario para un anuncio salvo lo que requiere a un humano: plantillas montadas en Canva, fotos de stock con licencia y la revisión ética.
+- El veredicto sigue en **NO** con supuestos conservadores (42,0 %).
+
+**Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-g63g2w`; 2) elegir idea (desde el Día 4); 3) revisión ética antes de vender.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `g63g2w`); luego, sección del pack de psicólogos en la web.
