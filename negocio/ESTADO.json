@@ -1,12 +1,12 @@
 {
   "fase": 1,
-  "dia_global": 2,
+  "dia_global": 3,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": null,
-  "ultima_sesion": "2026-10-19",
-  "hecho_ultima_sesion": "Día 1: estructura creada; criterios de filtro fijados; investigación de plataformas/comisiones/edad; panorama de 6 modelos; lista larga de 12 ideas con primer filtro (7 pasan, 4 descartadas, 1 dudosa).",
-  "siguiente_tarea": "Validar demanda y competencia en español para L1, L3, L5 (luego L2, L7, L11); revisar EULA Minecraft (L10); verificar edad mínima en términos de Etsy/Payhip/Lemon Squeezy/Gumroad.",
-  "ideas_vivas": ["L1", "L2", "L3", "L5", "L7", "L8", "L11", "L10?"]
+  "ultima_sesion": "2026-12-09",
+  "hecho_ultima_sesion": "Día 2: demanda/competencia en español de L1, L2, L3, L5, L11 (04_DEMANDA_COMPETENCIA.md); datos de matrícula del Ministerio; edad mínima verificada en Gumroad/Payhip/Lemon Squeezy/Etsy/Stripe (todas → cuenta del adulto); L10 descartada (EULA Mojang); puntuación preliminar (05_PUNTUACION_PRELIMINAR.md): todas ≈3/5, líder provisional L1+L7 (3,15).",
+  "siguiente_tarea": "Volumen de búsqueda (Google Trends/autocompletar) para las ideas vivas; explorar 1–2 ideas nuevas con comprador adulto; confirmar fin de TpT Premium; actualizar puntuación.",
+  "ideas_vivas": ["L1+L7", "L2", "L5", "L11", "L8 (bonus)"]
 }
