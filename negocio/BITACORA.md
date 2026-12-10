@@ -616,3 +616,20 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-g63g2w`; 2) elegir idea (desde el Día 4); 3) revisión ética antes de vender.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `g63g2w`); luego, sección del pack de psicólogos en la web.
+
+---
+
+## Día 27 — 2026-12-10 (Fase 2/3: preparación del 2.º sector de B)
+
+**Incidencia**: la sesión volvió a arrancar en el Día 1 (rama `emsrak`, 23.ª vez) y rehíce el Día 2 (≈ media sesión; commit 91b8a46) antes de verlo al listar las ramas remotas. Anulado con `merge -s ours` sobre `g63g2w` (Día 26). El 9 de diciembre (rama `eh8ngt`) **se perdió la sesión entera**: no existe ningún Día 27 anterior.
+- No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+- Del Día 2 duplicado sale una idea útil para el riesgo de B: las plantillas genéricas están comoditizadas (Canva regala plantillas por sector y la IA las genera), así que lo defendible es el nicho más un diferenciador. En psicólogos, ese diferenciador es el enfoque ético.
+
+**Avances**
+- **Página web del pack de psicólogos**: `web/psicologos.html` (ConsultaPost, nombre provisional), con hero, qué incluye (4 tarjetas + galería de 8 maquetas), la sección "Pensado para el Código Deontológico", precio de 17 € con el botón desactivado y FAQ propias ("¿Los textos son consejo clínico?"). Enlazada desde el menú y el pie de `index.html`.
+- Revisada con Playwright a 390 px y 1200 px: sin scroll horizontal y sin recursos rotos. Quité una mención literal de "plazas limitadas" (aunque iba negada) para que no salte el validador de palabras prohibidas.
+- **Punto de control del simulador**: no cambia ningún parámetro (la web no altera la conversión supuesta). La referencia sigue en el **42,0 %**.
+
+**Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-emsrak`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `emsrak`); después, CHECKPOINT 1 en `entregables/checkpoint_1/`.

@@ -1,13 +1,13 @@
 {
   "fase": 2,
-  "dia_global": 27,
+  "dia_global": 28,
   "idea_elegida": null,
   "checkpoints": [],
   "bloqueado_por_humano": false,
   "decision_pendiente": "Elegir idea A/B/C. Recomendación Día 8: B como catálogo (inmobiliarias + psicólogos, 17/29 €) vendido en web ES (Payhip) + Etsy con anuncios en español E INGLÉS. Ver 🔴_ACCION_REQUERIDA.md. Responder en negocio/RESPUESTA_HUMANO.md.",
-  "ultima_sesion": "2026-12-08",
-  "hecho_ultima_sesion": "Día 26: arranque en Día 1 por 21.ª vez (rama g63g2w); se rehízo el Día 2 (commit 8675d68) antes de detectarlo; anulado con merge -s ours sobre k2553p. Mockups del anuncio del pack de psicólogos (mockups_psi.py, 7 × ES/EN, con validación de palabras prohibidas y recuento de 34 diseños). Texto del anuncio Etsy ES/EN (anuncio_psicologos.py → ANUNCIO_PSICOLOGOS.md; títulos 125/130, 13 etiquetas ≤20). Simulador dia21.py reproduce 42,0 %.",
-  "siguiente_tarea": "1) ANTES DE NADA: git fetch y ponerse sobre la rama con mayor dia_global (hoy claude/confident-tesla-g63g2w); revisar RESPUESTA_HUMANO en todas las ramas. 2) Actualizar la web (web/index.html) con una sección/página del pack de psicólogos. 3) Si sigue sin elegirse idea: preparar CHECKPOINT 1 en entregables/checkpoint_1/ (estado de web, simulador y resumen).",
+  "ultima_sesion": "2026-12-10",
+  "hecho_ultima_sesion": "Día 27: arranque en el Día 1 por 23.ª vez (rama emsrak; el 9-dic, rama eh8ngt, se perdió entero). Se rehízo el Día 2 (91b8a46) antes de detectarlo; anulado con merge -s ours sobre g63g2w. Nueva página web/psicologos.html (pack de psicólogos, 17 €) enlazada desde index.html; revisada en móvil y escritorio.",
+  "siguiente_tarea": "1) ANTES DE NADA: git fetch y ponerse sobre la rama con mayor dia_global (hoy claude/confident-tesla-emsrak); revisar RESPUESTA_HUMANO.md en todas las ramas. 2) CHECKPOINT 1 en entregables/checkpoint_1/ (estado de la web, simulador dia21.py = 42,0 %, resumen). 3) Opcional: un aprendizaje del Día 2 duplicado (el producto genérico está comoditizado por la IA y Canva gratis), anotarlo en el riesgo de B.",
   "finalistas": {
     "A": "L13+L7 opositores",
     "B": "L5 inmobiliarias",
@@ -19,7 +19,7 @@
     "B": 0.35,
     "C": 0.23
   },
-  "nota_ramas": "Línea principal: 5cc7e21 → lauy9y (D2) → ise0l1 (D3) → fnmjjw (D4) → bb8zsu (D5) → wrrkun (D6) → e2k4ce (D7) → 2loft6 (D8). Todas las demás ramas confident-tesla-* son Días 2 duplicados (descartados). Rama por defecto (2gx72p) sigue en el Día 1. → 9sf6u8 (D9). Duplicados D2 adicionales: uph903, 1zg9sz, lfcc0k (13–15 nov). → 2hgi05 (D10). → tkfnj4 (D11; su commit de Día 2 duplicado queda en el historial pero anulado: el árbol es el de 2hgi05 + Día 11). → ucgjlr (D12, integra tkfnj4 por fast-forward/merge). → sff658 (D13). → b5hizx (D14, fast-forward desde sff658). → rzx5pl (D15: merge de b5hizx; el árbol es igual al de b5hizx más el registro del Día 15). → bc2ql2 (D16: merge de rzx5pl que conserva su árbol + registro; su Día 2 duplicado queda anulado). → dcbtqp (D17: merge de bc2ql2 que conserva su árbol; su Día 2 duplicado queda anulado). → lilbm4 (D18: fast-forward desde dcbtqp, sin duplicado). → ivpvmb (D19: fast-forward desde lilbm4, sin duplicado). → npcn86 (D20: fast-forward desde ivpvmb, sin duplicado). → uuuhxr (D21: merge -s ours de npcn86; su Día 2 duplicado queda anulado). → y1uhg2 (D22: fast-forward desde uuuhxr, sin duplicado). Duplicados D2 sin detectar: 7o13j0, 3kpzw6, kfran5 (1–3 dic, PR #16–#18). → hg2jth (D23: fast-forward desde y1uhg2, sin duplicado). Duplicado D2 sin detectar: iq23s7 (5 dic). → ck5g3u (D24: fast-forward desde hg2jth, sin duplicado). Duplicado D2 sin detectar al inicio: k2553p (7 dic), anulado en la misma rama con merge -s ours. → k2553p (D25: merge -s ours sobre ck5g3u). → g63g2w (D26: merge -s ours sobre k2553p; su Día 2 duplicado 8675d68 queda anulado).",
+  "nota_ramas": "Línea principal: 5cc7e21 → lauy9y (D2) → ise0l1 (D3) → fnmjjw (D4) → bb8zsu (D5) → wrrkun (D6) → e2k4ce (D7) → 2loft6 (D8). Todas las demás ramas confident-tesla-* son Días 2 duplicados (descartados). Rama por defecto (2gx72p) sigue en el Día 1. → 9sf6u8 (D9). Duplicados D2 adicionales: uph903, 1zg9sz, lfcc0k (13–15 nov). → 2hgi05 (D10). → tkfnj4 (D11; su commit de Día 2 duplicado queda en el historial pero anulado: el árbol es el de 2hgi05 + Día 11). → ucgjlr (D12, integra tkfnj4 por fast-forward/merge). → sff658 (D13). → b5hizx (D14, fast-forward desde sff658). → rzx5pl (D15: merge de b5hizx; el árbol es igual al de b5hizx más el registro del Día 15). → bc2ql2 (D16: merge de rzx5pl que conserva su árbol + registro; su Día 2 duplicado queda anulado). → dcbtqp (D17: merge de bc2ql2 que conserva su árbol; su Día 2 duplicado queda anulado). → lilbm4 (D18: fast-forward desde dcbtqp, sin duplicado). → ivpvmb (D19: fast-forward desde lilbm4, sin duplicado). → npcn86 (D20: fast-forward desde ivpvmb, sin duplicado). → uuuhxr (D21: merge -s ours de npcn86; su Día 2 duplicado queda anulado). → y1uhg2 (D22: fast-forward desde uuuhxr, sin duplicado). Duplicados D2 sin detectar: 7o13j0, 3kpzw6, kfran5 (1–3 dic, PR #16–#18). → hg2jth (D23: fast-forward desde y1uhg2, sin duplicado). Duplicado D2 sin detectar: iq23s7 (5 dic). → ck5g3u (D24: fast-forward desde hg2jth, sin duplicado). Duplicado D2 sin detectar al inicio: k2553p (7 dic), anulado en la misma rama con merge -s ours. → k2553p (D25: merge -s ours sobre ck5g3u). → g63g2w (D26: merge -s ours sobre k2553p; su Día 2 duplicado 8675d68 queda anulado). Duplicado D2 perdido entero: eh8ngt (9 dic). → emsrak (D27: merge -s ours sobre g63g2w; su Día 2 duplicado 91b8a46 queda anulado).",
   "prob_500_fase2_v1": {
     "A": 0.222,
     "B": 0.386,
@@ -38,7 +38,7 @@
     "escalera de 4 € en Etsy"
   ],
   "segundo_sector_B": "psicólogos (reserva: fisioterapia) — especificación en investigacion/17_ESPEC_PACK_PSICOLOGOS.md",
-  "rama_mas_avanzada": "claude/confident-tesla-g63g2w",
+  "rama_mas_avanzada": "claude/confident-tesla-emsrak",
   "prob_500_fase2_v4": {
     "BB_etsyES": 0.416,
     "BB_hotmart": 0.318,
