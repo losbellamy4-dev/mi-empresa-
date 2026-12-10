@@ -23,3 +23,12 @@ Filtros F1–F8 definidos en `00_CRITERIOS.md`. ✅ pasa · ❌ no pasa · ⚠�
 3. TAM/SAM/SOM honesto para las que sobrevivan (datos de matrícula en ESO/Bachillerato del Ministerio de Educación; nº de docentes; nº de micro-negocios).
 4. Revisar EULA de Minecraft para L10 (descartar o mantener).
 5. Verificar edad mínima en términos oficiales de Etsy, Payhip, Lemon Squeezy, Gumroad.
+
+## Actualización del Día 2 (2026-12-10). Detalle en `04_DEMANDA_Y_COMPETENCIA.md`
+- L1 ✅ viva y reforzada **si se especializa** en el sistema español (absorbe L7 como imán gratuito, L8 como bonus y L11 como módulo).
+- L2 ⬇️ reserva: competencia gratuita masiva y poca credibilidad del dueño en finanzas de adultos.
+- L3 ⬇️ reserva: la demanda es real, pero los compradores son docentes y confían en docentes; precio de ~2 €.
+- L5 ✅ viva (canal Etsy, nicho concreto y packs).
+- L7 ❌ como producto de pago (saturado por herramientas gratuitas con IA) → solo como imán de tráfico.
+- L10 ❌ DESCARTADA: el EULA de Minecraft prohíbe vender los mods y las directrices pueden retirarse sin aviso.
+- L11 ⚠️ viva con dudas (no hay mazos de pago para la PAU; ¿hueco o falta de demanda?).
