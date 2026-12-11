@@ -4,7 +4,7 @@
 
 
 > ⚠️ **URGENTE: se siguen perdiendo días. El 8 de diciembre (rama `g63g2w`) la sesión volvió a arrancar en el Día 1 y rehízo el Día 2 antes de detectarlo (21.ª vez). El 7 de diciembre se perdió media sesión (rama `k2553p`: rehízo el Día 2 antes de detectarlo). El 5 de diciembre se perdió otro (rama `iq23s7`, Día 2 duplicado); antes, el 1, 2 y 3 de diciembre.** Esas sesiones arrancaron en el Día 1, no se dieron cuenta y rehicieron el Día 2 (PR #16–#18: son duplicados, se pueden cerrar). Hoy (18.ª vez) se detectó al inicio y no se perdió nada.
-> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-s89xq4`** (o, si ya no es la última, la que indique `ESTADO.json` → `rama_mas_avanzada`) (incluye todo hasta el Día 26; PR #23: https://github.com/losbellamy4-dev/mi-empresa-/pull/23). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
+> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-s89xq4`** (o, si ya no es la última, la que indique `ESTADO.json` → `rama_mas_avanzada`) (incluye todo hasta el Día 28; PR #26: https://github.com/losbellamy4-dev/mi-empresa-/pull/26). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
 >
 > Recordatorio: la **elección de idea** (A/B/C) sigue pendiente desde el Día 4. La recomendación es B. Se responde en `negocio/RESPUESTA_HUMANO.md`.
 
