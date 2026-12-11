@@ -633,3 +633,22 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-emsrak`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `emsrak`); después, CHECKPOINT 1 en `entregables/checkpoint_1/`.
+
+---
+
+## Día 28 — 2026-12-11 (Fase 2/3: CHECKPOINT 1)
+
+**Incidencia**: la sesión volvió a arrancar en el Día 1 (rama `s89xq4`, 24.ª vez). Esta vez **se detectó al inicio** con `git fetch`: fast-forward a `emsrak` (Día 27) sin perder nada. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **CHECKPOINT 1** en `entregables/checkpoint_1/`: `RESUMEN.md` (estado por fase, evolución de P(≥ 500 €) desde v1 hasta hoy, estado de la web y del producto, problemas y próximos pasos), 6 capturas de la web (escritorio y móvil) y los resultados del simulador de hoy.
+- **Punto de control del simulador**: `dia21.py` reproduce la referencia, **42,0 %** (mediana 362 €, P(0 ventas) 7,1 %).
+- **Bug de la web corregido**: en móvil, el menú de `index.html` se salía 7 px desde el Día 27. Ahora la cabecera salta de línea en pantallas de hasta 480 px. Verificado sin scroll horizontal en las 3 páginas.
+
+**Aprendizaje**
+- Las revisiones del Día 27 no detectaron el desbordamiento porque se hicieron sobre `psicologos.html`, no sobre `index.html`. A partir de ahora hay que medir `scrollWidth` en **todas** las páginas cada vez que se toque la web.
+- El veredicto sigue en **NO** con supuestos conservadores (42,0 %).
+
+**Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-s89xq4`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `s89xq4`). Después, guía paso a paso de la prueba Etsy-EN para un adulto.

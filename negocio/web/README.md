@@ -17,3 +17,6 @@ Sitio estático sin dependencias para la idea **B (plantillas Canva para inmobil
 - Nueva página `psicologos.html` (ConsultaPost, nombre provisional): pack de psicólogos a 17 €, con una sección "Pensado para el Código Deontológico", FAQ propias y 12 maquetas en `assets/psi/`. Enlazada desde el menú y el pie de `index.html`.
 - Revisada en Playwright a 390 px y 1200 px: sin scroll horizontal y sin recursos rotos. Sin palabras de promesa ni de urgencia.
 - 🔴 Antes de vender: enlace de Payhip (adulto) y revisión ética (§5 de `🔴_ACCION_REQUERIDA.md`).
+
+## Día 28
+- Arreglado: en móvil (390 px), el menú de `index.html` se salía 7 px desde que se añadió "Psicólogos". Con `@media (max-width:480px)`, la cabecera salta de línea en `index.html` y `psicologos.html`. Comprobado en Playwright: sin scroll horizontal en las 3 páginas.
