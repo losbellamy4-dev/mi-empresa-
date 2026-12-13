@@ -652,3 +652,26 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-s89xq4`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `s89xq4`). Después, guía paso a paso de la prueba Etsy-EN para un adulto.
+
+---
+
+## Día 29 — 2026-12-13 (Fase 2/3: calibración del modelo y guía de la prueba Etsy-EN)
+
+**Incidencia**: la sesión volvió a arrancar en el Día 1 (rama `ji00za`, 25.ª vez). **Se detectó al inicio** con `git fetch` y la rama se movió a `s89xq4` (Día 28) sin perder nada. El 12 de diciembre no hay ninguna sesión guardada. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **Calibración de P(0 ventas)** (`simulador/dia29.py` → `resultados/dia29.md`), tarea pendiente desde el Día 10:
+  - Fuentes revisadas: el «89 % de productos de Gumroad a 0 €» que circula en 2026 **no es una medición** (al 91 % del dataset le falta el dato de ventas). Se mantiene el 44 % de Gumroad como referencia.
+  - Se multiplicaron las odds de «canal muerto» de todos los canales hasta que un producto suelto diera 35, 44 y 55 % de P(0 ventas) (×1,52, ×2,03 y ×3,09).
+  - Referencia (catálogo BB+2EN, oferta real): **42,0 % → 34,1 % / 30,2 % / 23,8 %**. Mediana: 362 → 170 € con la calibración al 44 %.
+  - **La regla de la prueba Etsy-EN no cambia**: con Etsy-EN observado vivo, V = 300 (≈ 260 visitas en el mes 2) da ≥ 50 % en las cuatro calibraciones (54–65 %).
+- **Nueva referencia conservadora: 30,2 %.** Actualizados `modelo/VEREDICTO.md` (nota v5.4), `investigacion/13_CANAL_MUERTO.md`, `simulador/README.md` y `ESTADO.json`.
+- **Guía paso a paso de la prueba Etsy-EN** para Adrián y el adulto: `entregables/GUIA_PRUEBA_ETSY_EN.md` (4 fases y 12 pasos; los 🔴 marcados; tabla de medición para copiar en `RESPUESTA_HUMANO.md`; tabla de decisión con rangos de todas las calibraciones, comprobados con el simulador).
+
+**Aprendizaje**
+- El v5 era unos 12 pp optimista *antes* de la prueba. Pero como el resultado es bimodal (Etsy-EN arranca o no arranca), la calibración apenas afecta a la decisión *después* de medir. El valor de la prueba sube: es lo único que despeja la incertidumbre.
+- El veredicto sigue en **NO** con supuestos conservadores (30,2 %; sin calibrar, 42,0 %).
+
+**Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-ji00za`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `ji00za`). Después, actualizar `entregables/checkpoint_1/RESUMEN.md` y la tabla de la 🔴 a la referencia calibrada (30,2 %).

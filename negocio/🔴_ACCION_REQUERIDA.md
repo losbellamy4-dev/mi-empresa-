@@ -1,10 +1,12 @@
-# 🔴 ACCIÓN REQUERIDA (actualizado el Día 28, 2026-12-11)
+# 🔴 ACCIÓN REQUERIDA (actualizado el Día 29, 2026-12-13)
 
-> ⚠️ **El 9 de diciembre se perdió la sesión entera (rama `eh8ngt`, Día 2 duplicado) y el 10 de diciembre media (rama `emsrak`).** La rama por defecto debe ser ahora **`claude/confident-tesla-s89xq4`** (incluye todo hasta el Día 27).
+> ⚠️ **Hoy (13 dic) la sesión volvió a arrancar en el Día 1 (25.ª vez); se detectó al inicio y no se perdió nada. El 12 de diciembre no hay ninguna sesión guardada.** La rama por defecto debe ser ahora **`claude/confident-tesla-ji00za`** (incluye todo hasta el Día 29).
+>
+> 📉 **Cambio de cifras (Día 29):** al calibrar el simulador con datos reales de productos que no venden nada, la probabilidad estimada de llegar a 500 € **baja de 42 % a 30 %**. La regla de la prueba de Etsy en inglés no cambia (ver `modelo/VEREDICTO.md`).
 
 
 > ⚠️ **URGENTE: se siguen perdiendo días. El 8 de diciembre (rama `g63g2w`) la sesión volvió a arrancar en el Día 1 y rehízo el Día 2 antes de detectarlo (21.ª vez). El 7 de diciembre se perdió media sesión (rama `k2553p`: rehízo el Día 2 antes de detectarlo). El 5 de diciembre se perdió otro (rama `iq23s7`, Día 2 duplicado); antes, el 1, 2 y 3 de diciembre.** Esas sesiones arrancaron en el Día 1, no se dieron cuenta y rehicieron el Día 2 (PR #16–#18: son duplicados, se pueden cerrar). Hoy (18.ª vez) se detectó al inicio y no se perdió nada.
-> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-s89xq4`** (o, si ya no es la última, la que indique `ESTADO.json` → `rama_mas_avanzada`) (incluye todo hasta el Día 28; PR #26: https://github.com/losbellamy4-dev/mi-empresa-/pull/26). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
+> **Arreglo de 1 minuto, gratis y sin datos personales:** en GitHub → *Settings → General → Default branch*, pon como rama por defecto **`claude/confident-tesla-ji00za`** (o, si ya no es la última, la que indique `ESTADO.json` → `rama_mas_avanzada`) (incluye todo hasta el Día 29; PR #27). Alternativa: fusionar el PR de esa rama en `claude/confident-tesla-2gx72p` y cerrar los PR antiguos (#1–#18).
 >
 > Recordatorio: la **elección de idea** (A/B/C) sigue pendiente desde el Día 4. La recomendación es B. Se responde en `negocio/RESPUESTA_HUMANO.md`.
 
@@ -34,7 +36,7 @@ Comentarios: (opcional)
 
 ## 2. (URGENTE, 2 minutos) Arreglar la continuidad entre sesiones ⚠️ sigue pasando
 Cada sesión diaria arranca desde la rama por defecto del repo (`claude/confident-tesla-2gx72p`), que sigue en el **Día 1**. El 24, 25, 26 y 28 de octubre, cuatro sesiones rehicieron el Día 2 desde cero (`kmq0em`, `odi82r`, `nksbhx`, `smd1j5`): **cuatro días perdidos de once**.
-**Solución:** en GitHub → *Settings → General → Default branch*, cambia la rama por defecto a **`claude/confident-tesla-s89xq4`** (la más avanzada, Día 28; contiene todo lo anterior). Alternativa: fusionar esa rama en `claude/confident-tesla-2gx72p`. No cuesta dinero ni requiere datos personales.
+**Solución:** en GitHub → *Settings → General → Default branch*, cambia la rama por defecto a **`claude/confident-tesla-ji00za`** (la más avanzada, Día 29; contiene todo lo anterior). Alternativa: fusionar esa rama en `claude/confident-tesla-2gx72p`. No cuesta dinero ni requiere datos personales.
 
 ## 3. (Opcional, gratis, con un adulto) Medir Etsy de verdad
 Una cuenta gratuita de eRank (o de vendedor en Etsy) enseña el volumen real de búsqueda en Etsy de "plantillas inmobiliaria" y "plantillas psicologos". Es el dato que más incertidumbre quitaría al modelo. Si lo consigues, pégalo en `RESPUESTA_HUMANO.md`.

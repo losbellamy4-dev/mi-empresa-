@@ -15,3 +15,4 @@ Solo usa la librería estándar de Python.
 - `dia10.py` (Día 10): auditoría de P(0 ventas) con "canales muertos" (modelo v5) y regla de la prueba Etsy-EN recalculada → `resultados/dia10.md`.
 - `dia12.py`–`dia14.py`, `dia20.py`: sensibilidad de canales muertos, oferta grande, sueltos (caníbal/aditivo) y oferta real de un solo nivel (referencia actual 42,0 %) → `resultados/dia12–14.md`, `dia20.md`.
 - `dia21.py` (Día 22): estrés del 2.º sector (psicólogos en Etsy-EN ×0,3 / ×0) y aporte del 2.º sector → `resultados/dia21.md`.
+- `dia29.py` (Día 29): calibración de P(0 ventas) frente al 44 % de Gumroad; **referencia conservadora actual 30,2 %** (42,0 % sin calibrar) → `resultados/dia29.md`.
