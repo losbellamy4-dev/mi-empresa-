@@ -675,3 +675,24 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-ji00za`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `ji00za`). Después, actualizar `entregables/checkpoint_1/RESUMEN.md` y la tabla de la 🔴 a la referencia calibrada (30,2 %).
+
+---
+
+## Día 30 — 2026-12-14 (Fase 2/3: cifras calibradas y comparación justa de las finalistas)
+
+**Incidencia**: la sesión volvió a arrancar en el Día 1 (rama `uk3n1s`, 26.ª vez) y **rehízo el Día 2 (≈ 20 min, commit 33f38a1) antes de detectarlo** al listar los PR abiertos (hay 27). El force-push para corregirlo fue denegado, así que se anuló con `merge -s ours` sobre `ji00za` (Día 29). El árbol es idéntico al del Día 29 y no se perdió nada. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+- Lo único útil del duplicado: un dato reciente de TAM para C (ESO 2.089.403 + Bachillerato 704.256 alumnos en 2024-25, Ministerio) y la confirmación de que el EULA de Minecraft impide vender add-ons. Ninguno cambia las decisiones.
+
+**Avances**
+- `entregables/checkpoint_1/RESUMEN.md`: añadida la fila v5.5 (calibración del Día 29, **30,2 %**) y actualizada la lectura de la regla de Etsy-EN (54–65 % en todas las calibraciones).
+- **Nuevo `simulador/dia30.py`**: las tres finalistas con el **mismo motor y la misma calibración**. Antes, A y C solo tenían cifras v1/v2, sin canales muertos. P(≥ 500 €) de cada producto suelto con la calibración al 44 %: **B 11,2 % (12,5 % con agencia) > A 5,8 % (6,6 %) > C 2,7 %**. El orden se mantiene en las 4 calibraciones.
+- `🔴_ACCION_REQUERIDA.md`: tabla de elección reescrita con estas cifras comparables, y la rama por defecto pasa a `uk3n1s`.
+- `modelo/VEREDICTO.md`: nota del Día 30.
+
+**Aprendizaje**
+- Que B fuera la mejor no era un efecto de haberla modelado con más cariño: con el mismo motor, B sigue dando unas 2 veces la probabilidad de A y unas 4 la de C.
+- La comprobación de continuidad tiene que ser lo **primero**, antes incluso de leer `ESTADO.json`: `git ls-remote` y el número de PR abiertos.
+
+**Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-uk3n1s`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `uk3n1s`). Después, revisar la web y, si sigue sin elección, hacer el borrador de `GUIA_DE_LANZAMIENTO.md` para B.
