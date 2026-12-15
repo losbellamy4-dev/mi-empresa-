@@ -6,7 +6,7 @@ Sitio estático sin dependencias para la idea **B (plantillas Canva para inmobil
 - `legal.html`: borrador de aviso legal (🔴 lo completa un adulto).
 - Nombre "CasaPost": provisional, no comprobado (dominio ni marca).
 
-🔴 Antes de publicar (lo hace un adulto): enlaces de Payhip, datos del titular, dominio, hosting (GitHub Pages / Netlify gratis).
+🔴 Antes de publicar (lo hace un adulto): enlaces de Payhip, datos del titular, dominio, hosting (Netlify o Cloudflare Pages gratis; **no GitHub Pages**: sus condiciones limitan los sitios de venta — Día 31).
 
 ## Día 18
 - Las tarjetas y la galería usan las maquetas reales (`assets/*.svg`, copiadas de `producto/maquetas/svg/`). Cuando Adrián monte las plantillas en Canva, hay que sustituirlas por capturas de verdad.

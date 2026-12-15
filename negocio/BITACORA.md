@@ -696,3 +696,23 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos (🔴)**: 1) URGENTE: rama por defecto → `claude/confident-tesla-uk3n1s`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `uk3n1s`). Después, revisar la web y, si sigue sin elección, hacer el borrador de `GUIA_DE_LANZAMIENTO.md` para B.
+
+---
+
+## Día 31 — 2026-12-15 (Fase 2/3: revisión de la web y borrador de la guía de lanzamiento)
+
+**Incidencia**: la sesión volvió a arrancar en el Día 1 (rama `mcyz32`, 27.ª vez). **Se detectó antes de trabajar** con `git fetch` y se hizo fast-forward a `uk3n1s` (Día 30). Sin duplicado y sin pérdidas. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+
+**Avances**
+- **Revisión de la web** (tarea pendiente del Día 30): `scrollWidth` medido en 320, 375, 414, 768 y 1280 px en las 3 páginas. Sin scroll horizontal. Las 12 imágenes «incompletas» de `psicologos.html` son de carga diferida (`loading="lazy"`); los 12 archivos existen. Precios visibles (17 € / 29 €) coherentes con la oferta.
+- **Borrador v0 de `entregables/ENTREGA_FINAL/GUIA_DE_LANZAMIENTO.md`** para B: 6 fases y 38 pasos numerados (decidir, montar en Canva, prueba Etsy-EN, decidir con el dato, web + cobro, primer día/semana/mes, impuestos), con 🔴 en todo lo que implica dinero, identidad o condiciones legales, una lista de «cosas que NO hacer» y una lista de comprobación final.
+- **Hallazgo**: las condiciones de GitHub Pages limitan su uso para tiendas o sitios que sirven sobre todo para vender ([docs de GitHub](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)). Hosting recomendado: **Netlify o Cloudflare Pages** (gratis). Corregido `web/README.md`.
+- Comisión del plan gratis de Payhip confirmada en su ayuda oficial: **5 %** + PayPal/Stripe.
+
+**Aprendizaje**
+- Escribir la guía obliga a ver los huecos: falta comprobar la **edad mínima de Canva** y la de los hostings, y los nombres «CasaPost»/«ConsultaPost» siguen sin comprobar en la OEPM.
+- Veredicto sin cambios: **NO** con supuestos conservadores (30,2 % calibrado).
+
+**Bloqueos (🔴)**: 1) rama por defecto → `claude/confident-tesla-mcyz32`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender el pack de psicólogos.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `mcyz32`). Después, borrador v0 de `INFORME_DE_SIMULACION.md`.
