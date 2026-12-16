@@ -1,4 +1,6 @@
-# 🔴 ACCIÓN REQUERIDA (actualizado el Día 31, 2026-12-15)
+# 🔴 ACCIÓN REQUERIDA (actualizado el Día 32, 2026-12-16)
+
+> 🆕 **Día 32:** ya está el borrador del **informe de simulación**: `entregables/ENTREGA_FINAL/INFORME_DE_SIMULACION.md` (≈ 30 % de llegar a 500 € antes de probar nada; 54–65 % si la prueba de Etsy-EN da ≥ 260 visitas en el mes 2). ⚠️ Hoy la sesión volvió a arrancar en el Día 1 (**28.ª vez**) y rehízo el Día 2 antes de detectarlo. Se corrigió sin pérdidas. **La rama por defecto debería ser ahora `claude/confident-tesla-5f31yu`** (incluye todo hasta el Día 32). Hay 30 PR abiertos; el que importa es el **#30**.
 
 > 🆕 **Día 31:** hay un borrador de la **guía de lanzamiento** completa para B: `entregables/ENTREGA_FINAL/GUIA_DE_LANZAMIENTO.md`. Leedla juntos (adulto + Adrián): explica qué haría cada uno y qué cuesta (menos de 1 $ para la prueba; ≈ 15 € el primer año con dominio). Hoy la sesión arrancó otra vez en el Día 1 (27.ª vez), pero se detectó antes de trabajar y no se perdió nada.
 
@@ -35,7 +37,7 @@ Comentarios: (opcional)
 
 ## 2. (URGENTE, 2 minutos) Arreglar la continuidad entre sesiones ⚠️ sigue pasando
 Cada sesión diaria arranca desde la rama por defecto del repo (`claude/confident-tesla-2gx72p`), que sigue en el **Día 1**. El 24, 25, 26 y 28 de octubre, cuatro sesiones rehicieron el Día 2 desde cero (`kmq0em`, `odi82r`, `nksbhx`, `smd1j5`): **cuatro días perdidos de once**.
-**Solución:** en GitHub → *Settings → General → Default branch*, cambia la rama por defecto a **`claude/confident-tesla-mcyz32`** (la más avanzada, Día 31; contiene todo lo anterior). Alternativa: fusionar esa rama en `claude/confident-tesla-2gx72p`. No cuesta dinero ni requiere datos personales.
+**Solución:** en GitHub → *Settings → General → Default branch*, cambia la rama por defecto a **`claude/confident-tesla-5f31yu`** (la más avanzada, Día 32; contiene todo lo anterior). Alternativa: fusionar esa rama en `claude/confident-tesla-2gx72p`. No cuesta dinero ni requiere datos personales.
 
 ## 3. (Opcional, gratis, con un adulto) Medir Etsy de verdad
 Una cuenta gratuita de eRank (o de vendedor en Etsy) enseña el volumen real de búsqueda en Etsy de "plantillas inmobiliaria" y "plantillas psicologos". Es el dato que más incertidumbre quitaría al modelo. Si lo consigues, pégalo en `RESPUESTA_HUMANO.md`.

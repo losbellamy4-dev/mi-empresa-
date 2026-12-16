@@ -1,4 +1,4 @@
-# SIGUIENTE: borrador v0 (Día 31). Falta: confirmar idea elegida; rellenar nombres/dominio definitivos; repasar cifras con la última corrida del simulador antes de mayo.
+# SIGUIENTE: borrador v0 (Día 31; edades de Canva y del hosting añadidas el Día 32). Falta: confirmar idea elegida; rellenar nombres/dominio definitivos; repasar cifras con la última corrida del simulador antes de mayo.
 
 # Guía de lanzamiento — Plantillas de Canva para inmobiliarias (idea B)
 
@@ -49,7 +49,7 @@
 
 > Todo el diseño ya está hecho como maqueta: `producto/maquetas/index.html` (inmobiliarias) y `producto/maquetas_psicologos/index.html` (psicólogos, solo si se llega al 2.º sector). Se trata de **copiarlo en Canva**.
 
-5. 🔴 **Crear la cuenta gratuita de Canva** (o autorizar la de Adrián, según la edad mínima de Canva y las normas de la familia).
+5. 🔴 **Crear la cuenta gratuita de Canva** (o autorizar la de Adrián). *Edad mínima (verificado el Día 32):* según sus condiciones de uso, Canva exige **13 años** o la edad de consentimiento de datos del país. En España esa edad es **14 años** (LOPDGDD, art. 7). Un resumen de terceros indica que de 13 a 18 años hace falta permiso y supervisión de un adulto. → Adrián puede tener su propia cuenta con permiso del adulto, pero **los enlaces de plantilla que se venden conviene crearlos en una cuenta del adulto**, para que no se pierdan si se cierra la cuenta del menor. ([canva.com/policies/terms-of-use](https://canva.com/policies/terms-of-use/), [eSafety](https://esafety.gov.au/key-topics/esafety-guide/canva))
 6. 🧒 **Montar los 34 diseños** en inglés y en español, en las 3 paletas, siguiendo las medidas de las maquetas.
    - ⚠️ Usa **solo elementos gratuitos** (sin la corona de Pro). Así el comprador puede editarlas con Canva gratis y se cumple la licencia de Canva para vender plantillas.
    - ⚠️ **No** metas logos de portales inmobiliarios (Idealista, Fotocasa…) ni fotos de casas reales sin licencia.
@@ -104,7 +104,7 @@ Las probabilidades estimadas de cada fila están en la guía de la prueba. Son d
 17. 🔴💶 (Opcional) **Comprar el dominio** (.es o .com, ≈ 10–15 €/año [estimación; comprobar el precio el día de la compra]). Se puede empezar sin dominio, con la dirección gratuita del hosting, y comprarlo más adelante.
 
 ### 4.2 Publicar la web (gratis)
-18. 🔴 **Crear la cuenta de hosting** en **Netlify** o **Cloudflare Pages** (planes gratuitos para sitios estáticos).
+18. 🔴 **Crear la cuenta de hosting** en **Netlify** o **Cloudflare Pages** (planes gratuitos para sitios estáticos). *Edad (verificado el Día 32):* el acuerdo de Netlify fija un mínimo de **13 años** (o más, según el país). En Cloudflare, sus condiciones web piden **18** y el acuerdo de suscripción no está claro. → La cuenta la abre **el adulto**: es lo más sencillo y deja la web a nombre del mismo titular que el cobro. ([Netlify self-serve agreement](https://www.netlify.com/legal/self-serve-subscription-agreement.md), [Cloudflare website terms](https://cloudflare.com/fr-fr/website-terms))
     - ⚠️ **No usar GitHub Pages para esto**: sus condiciones limitan su uso para tiendas o sitios que sirvan sobre todo para vender ([documentación de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)).
 19. 🧒 **Subir la carpeta `negocio/web/`** (en Netlify basta con arrastrarla a la página de *Deploys*). Abrir la dirección que da el hosting en el móvil y en el ordenador y comprobar que todo se ve bien.
 20. 🔴 Si se compró dominio: conectarlo desde el panel del hosting (el propio hosting explica qué registros DNS poner) y activar HTTPS.

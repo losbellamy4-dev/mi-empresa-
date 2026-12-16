@@ -716,3 +716,22 @@ Diario del proyecto. Una entrada por sesión. Fecha límite de entrega: 15 de ma
 **Bloqueos (🔴)**: 1) rama por defecto → `claude/confident-tesla-mcyz32`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética antes de vender el pack de psicólogos.
 
 **Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `mcyz32`). Después, borrador v0 de `INFORME_DE_SIMULACION.md`.
+
+---
+
+## Día 32 — 2026-12-16 (Fase 2/3: informe de simulación v0)
+
+**Incidencia**: la sesión volvió a arrancar en el Día 1 (rama `5f31yu`, **28.ª vez**) y **rehízo el Día 2 (≈ 20 min, commit abb0cb8) antes de detectarlo** al listar los PR (había 29 abiertos). Corregido con reset de la propia rama sobre `mcyz32` (Día 31) y `--force-with-lease`, que esta vez sí se permitió. Árbol = Día 31 + Día 32, sin duplicado en el historial. No hay `RESPUESTA_HUMANO.md` en ninguna rama.
+- Lo único nuevo del duplicado: el avance 2025-26 da **806.178 docentes** no universitarios, y en L7 (generadores de horarios) hay mucha competencia gratuita con IA. Ninguno de los dos datos cambia las decisiones.
+
+**Avances**
+- **Simulador reproducido**: `python3 simulador/dia29.py` → referencia calibrada **30,2 %** (idéntica al Día 29, en 31 s).
+- **Nuevo `entregables/ENTREGA_FINAL/INFORME_DE_SIMULACION.md` (v0)**: respuesta corta, qué se simula, comparación de finalistas, por qué el resultado es bimodal, los **3 riesgos principales** (tráfico de Etsy-EN, competencia y conversión en Etsy, constancia y licencias), límites honestos del modelo y qué hacer.
+- **Edades verificadas para la guía**: Canva exige 13+ o la edad de consentimiento de datos del país (en España, 14 años, LOPDGDD art. 7). Netlify exige 13+. Las condiciones web de Cloudflare piden 18. → Las cuentas de Canva (enlaces que se venden) y de hosting las abre **el adulto**. Añadido a `GUIA_DE_LANZAMIENTO.md` (pasos 5 y 18).
+
+**Aprendizaje**
+- La comprobación de continuidad tiene que ser lo **primero**, antes de leer `ESTADO.json`. Esta vez falló porque la rama por defecto tenía un `ESTADO.json` coherente (Día 1) que no avisaba de nada.
+
+**Bloqueos (🔴)**: 1) rama por defecto → `claude/confident-tesla-5f31yu`; 2) elegir idea (pendiente desde el Día 4); 3) revisión ética del pack de psicólogos antes de venderlo.
+
+**Primera tarea de mañana**: `git fetch` y ponerse en la rama con mayor `dia_global` (hoy `5f31yu`). Después, borrador de `BITACORA_COMPLETA.md` o comprobar los nombres CasaPost/ConsultaPost.
